@@ -315,6 +315,28 @@ html.lang-en [data-ar-block]{direction:rtl}
 .hint{margin:0;color:#b79a6a;font-size:12.5px;line-height:1.6}
 @media(max-width:520px){.band{margin-top:26px}}
 </style>
+<style id="mg-video-css">
+.player{position:relative;max-width:min(380px,100%);margin:0 auto;aspect-ratio:9/16;border-radius:18px;overflow:hidden;
+  border:1px solid rgba(217,185,106,.3);background:#0f0906;box-shadow:0 12px 28px rgba(0,0,0,.45)}
+.player video{display:block;width:100%;height:100%;object-fit:cover;background:#0f0906}
+.vplay{position:absolute;top:36%;bottom:auto;inset-inline:0;margin-inline:auto;width:74px;height:74px;border-radius:999px;border:0;cursor:pointer;
+  background:linear-gradient(180deg,#f7dfa6,#d9b96a);color:#2a1a08;display:grid;place-items:center;
+  box-shadow:0 10px 24px rgba(0,0,0,.5),inset 0 1px 0 rgba(255,255,255,.5);transition:transform .12s}
+.vplay:hover{transform:scale(1.04)}
+.vplay svg{width:30px;height:30px;margin-inline-start:3px}
+.player.playing .vplay{display:none}
+.player video::-webkit-media-controls-panel{background:rgba(18,11,7,.85)}
+.promo-in{display:grid;gap:16px}
+@media(min-width:760px){.promo-in{grid-template-columns:minmax(0,320px) 1fr;align-items:start;gap:26px}}
+.promo-copy h2{margin:0 0 10px}
+.promo-copy .hint{margin:0;max-width:42ch;text-align:start}
+.promo-points{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:9px}
+.promo-points li{position:relative;padding-inline-start:20px;color:#e8d3a8;font-size:14px;line-height:1.6}
+.promo-points li::before{content:"";position:absolute;inset-inline-start:0;top:.55em;width:7px;height:7px;border-radius:999px;background:#d9b96a}
+.promo-copy .hint{margin-top:16px}
+#promo .player{margin:0}
+@media(max-width:759px){#promo .player{margin:0 auto}.promo-copy{order:-1}}
+</style>
 </head>
 
 <body>
@@ -357,6 +379,29 @@ html.lang-en [data-ar-block]{direction:rtl}
       <h1 data-en="Mobile game design">تصميم ألعاب موبايل</h1>
       <p data-en="I build short games in Egyptian Arabic that open straight from a link on your phone. Below: how I think about a game, and what I can build if you want one.">بشتغل على ألعاب قصيرة بالعربي المصري، بتفتح من اللينك على الموبايل على طول. تحت: إزاي بفكر في اللعبة، وإيه اللي أقدر أعمله لو عايز لعبة.</p>
     </div>
+
+    <section class="band" id="promo">
+      <div class="promo-in">
+        <div class="player" id="player">
+          <video id="promoVideo" playsinline preload="metadata" poster="design-promo-poster.jpg" width="720" height="1280" aria-label="فيديو صمّم لعبتك">
+            <source src="maged-design-promo.mp4" type="video/mp4">
+          </video>
+          <button class="vplay" type="button" id="promoPlay" aria-label="شغّل الفيديو" data-en-aria="Play the video">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+          </button>
+        </div>
+        <div class="promo-copy">
+          <h2 data-en="The promo">الفيديو</h2>
+          <p class="lead" data-en="How a game gets made, from the first idea to the last screen.">إزاي اللعبة بتتعمل، من أول فكرة لحد آخر شاشة.</p>
+          <ul class="promo-points">
+            <li data-en="One minute">دقيقة واحدة</li>
+            <li data-en="The game opens from a link">اللعبة بتفتح من لينك</li>
+            <li data-en="Runs on your phone in portrait">تشتغل على الموبايل طولي</li>
+          </ul>
+          <p class="hint" data-en="It plays with sound after you press play. Nothing starts on its own.">بيشتغل بالصوت بعد ما تدوس تشغيل. مفيش حاجة بتبدأ لوحدها.</p>
+        </div>
+      </div>
+    </section>
 
     <section class="band" data-ar-block>
       <h2>إزاي بفكر في اللعبة</h2>
@@ -749,6 +794,21 @@ html.lang-en [data-ar-block]{direction:rtl}
       setTimeout(function(){if(ideaEl)ideaEl.focus({preventScroll:true});},350);
     });
   });
+})();
+</script>
+<script id="mg-video-script">
+(function(){
+  var v=document.getElementById('promoVideo'),b=document.getElementById('promoPlay'),pl=document.getElementById('player');
+  if(!v||!b||!pl)return;
+  function start(){
+    v.controls=true;
+    pl.classList.add('playing');
+    var p=v.play();
+    if(p&&p.catch)p.catch(function(){pl.classList.remove('playing');v.controls=false;});
+  }
+  b.addEventListener('click',start);
+  v.addEventListener('click',function(){if(v.paused)start();});
+  v.addEventListener('ended',function(){pl.classList.remove('playing');v.controls=false;});
 })();
 </script>
 </body>
