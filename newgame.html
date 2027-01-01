@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ar" dir="rtl">
+<html lang="ar" dir="rtl" data-title-en="El Wakala — a new game from the Falah El Geet world" data-desc-en="El Wakala: a new game from the same land. Still in the works.">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -175,13 +175,60 @@ footer .copy{max-width:100%}
   box-shadow:0 10px 24px rgba(0,0,0,.45)}
 @media(max-width:620px){.shotsRow{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}}
 </style>
+<style id="mg-hdr-css">
+.hdr,.hdr *{box-sizing:border-box}
+.hdr{position:sticky;top:0;z-index:30;background:rgba(18,11,7,.92);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid rgba(217,185,106,.26)}
+.hdr .wrap{max-width:1080px;margin:0 auto;padding:0 16px;display:flex;align-items:center;gap:10px;min-height:58px;flex-wrap:wrap}
+.hdr .brand{display:flex;align-items:center;gap:9px;font-weight:800;font-size:19px;color:#fff4de;text-decoration:none;min-width:0;white-space:nowrap}
+.hdr .brand .mark{width:28px;height:28px;border-radius:9px;background:linear-gradient(160deg,#f3d79a,#c79a4d);display:grid;place-items:center;color:#2a1a08;font-size:15px;font-weight:900;flex:none}
+.hdr .brand>span:last-child{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hdr .art{font-weight:800;font-size:13.5px;color:#f3d79a;white-space:nowrap;flex:none;padding-inline-start:11px;border-inline-start:1px solid rgba(217,185,106,.34);line-height:1.1;text-decoration:none}
+.hdr .art:hover{color:#fff4de}
+.hdr .go{margin-inline-start:auto;display:inline-flex;align-items:center;gap:6px;background:#d9b96a;color:#2a1a08;font-weight:800;font-size:13.5px;padding:7px 15px;border-radius:999px;white-space:nowrap;text-decoration:none}
+.hdr .go:hover{background:#f3d79a}
+.hdr .uibtn{display:inline-grid;place-items:center;flex:none;cursor:pointer;padding:0;background:#1e120a;border:1px solid rgba(217,185,106,.26);color:#fff4de;border-radius:12px;width:36px;height:36px;font-size:16px;line-height:1;font-family:inherit}
+.hdr .uibtn:hover{border-color:#d9b96a;color:#fff}
+.hdr .lang{width:auto;padding:0 11px;font-size:12.5px;font-weight:800;color:#f3d79a;border-color:rgba(217,185,106,.45)}
+.hdr .lang:hover{background:rgba(217,185,106,.14);color:#f3d79a}
+.hdr .mnav{display:none;flex:1 0 100%;flex-direction:column;gap:2px;padding:6px 0 10px;border-top:1px solid rgba(217,185,106,.26)}
+.hdr .mnav.open{display:flex}
+.hdr .mnav a{display:block;padding:9px 12px;border-radius:12px;font-weight:700;font-size:14.5px;color:#efe3cd;text-decoration:none}
+.hdr .mnav a:hover{background:#1e120a}
+.hdr .mnav a[aria-current="page"]{background:#1e120a;color:#f3d79a}
+.hdr .mnav .play{display:none}
+@media(max-width:520px){
+ .hdr .wrap{gap:8px;min-height:54px}
+ .hdr .brand{font-size:16.5px;gap:7px}
+ .hdr .brand .mark{width:26px;height:26px;border-radius:8px;font-size:14px}
+ .hdr .art{display:none}
+ .hdr .go{display:none}
+ .hdr .uibtn{width:32px;height:32px;border-radius:10px;font-size:15px}
+ .hdr .lang{width:auto;height:32px;font-size:11.5px;padding:0 9px;margin-inline-start:auto}
+ .hdr .mnav .play{display:block;margin:0 0 4px;text-align:center;background:#d9b96a;color:#2a1a08;font-weight:800}
+}
+html.lang-en [data-ar-block]{direction:rtl}
+
+</style>
+<script>try{var q=/[?&]lang=(ar|en)/.exec(location.search);var l=q?q[1]:localStorage.getItem("mg_lang");if(l==="en"){document.documentElement.lang="en";document.documentElement.dir="ltr";document.documentElement.classList.add("lang-en");}}catch(e){}</script>
 </head>
 <body>
 
 <header class="hdr">
   <div class="wrap">
-    <a class="brand" href="index.html"><span class="mark">م</span>ألعاب ماجد</a>
-    <a class="go" href="falah.html">العب دلوقتي</a>
+    <a class="brand" href="index.html"><span class="mark" data-en="M">م</span><span data-en="Maged Games">ألعاب ماجد</span></a>
+    <a class="art" href="articles.html" data-en="Articles">مقالات</a>
+    <a class="go" href="falah.html" data-en="Play now">العب دلوقتي</a>
+    <button class="uibtn lang" id="langBtn" type="button" aria-label="Switch to English">EN</button>
+    <button class="uibtn burger" id="burger" type="button" aria-expanded="false" aria-controls="mnav" aria-label="القائمة" data-en-aria="Menu">☰</button>
+    <nav class="mnav" id="mnav">
+      <a class="play" href="falah.html" data-en="Play now">العب دلوقتي</a>
+      <a href="index.html" data-en="Home">الرئيسية</a>
+      <a href="falah.html" data-en="Falah El Geet">فلاح الغيط</a>
+      <a href="mekwagi.html" data-en="Mekwagi Stories">حكاوي المكوجي</a>
+      <a href="newgame.html" aria-current="page" data-en="El Wakala">الوكالة</a>
+      <a href="articles.html" data-en="Articles">مقالات</a>
+      <a href="design.html" data-en="Make a game">صمّم لعبتك</a>
+    </nav>
   </div>
 </header>
 
@@ -189,9 +236,9 @@ footer .copy{max-width:100%}
   <div class="wrap">
 
     <nav class="chips" aria-label="أقسام">
-      <a class="chip on" href="index.html#games">الألعاب</a>
-      <a class="chip" href="index.html#how">إزاي تلعب</a>
-      <a class="chip" href="index.html#about">عن الألعاب</a>
+      <a class="chip on" href="index.html#games" data-en="Games">الألعاب</a>
+      <a class="chip" href="index.html#how" data-en="How to play">إزاي تلعب</a>
+      <a class="chip" href="index.html#about" data-en="About">عن الألعاب</a>
     </nav>
 
     <div class="new">
@@ -300,19 +347,19 @@ footer .copy{max-width:100%}
             <circle cx="0" cy="2" r="16" fill="#ffd98a" opacity=".08"/>
           </g>
         </svg>
-        <span class="chip">مفاجأة</span>
-        <span class="chip soon">قريباً</span>
+        <span class="chip" data-en="Surprise">مفاجأة</span>
+        <span class="chip soon" data-en="Coming soon">قريباً</span>
       </div>
       <div class="in">
-        <h1>لعبة جديدة</h1>
-        <p class="sub">من نفس عالم الغيط.</p>
-        <p class="nm">الوكالة</p>
-        <p>لعبة تانية من نفس الأرض: نفس التراب، ونفس الناس اللي بتشقى فيه، وحكاية جديدة خالص. لسه بنجهزها دلوقتي، ومش جاهزة تتلعب.</p>
+        <h1 data-en="A new game">لعبة جديدة</h1>
+        <p class="sub" data-en="From the same El Geet world.">من نفس عالم الغيط.</p>
+        <p class="nm" data-en="El Wakala">الوكالة</p>
+        <p data-en="Another game from the same land: the same soil, the same people working it, and a brand new story. Still in the works, not ready to play yet.">لعبة تانية من نفس الأرض: نفس التراب، ونفس الناس اللي بتشقى فيه، وحكاية جديدة خالص. لسه بنجهزها دلوقتي، ومش جاهزة تتلعب.</p>
         <div class="stat">
-          <span class="lab">شغالين عليها</span>
+          <span class="lab" data-en="In the works">شغالين عليها</span>
           <span class="bar"><i></i></span>
         </div>
-        <p class="last">أول ما تخلص، هتلاقيها هنا على الموقع مع باقي الألعاب.</p>
+        <p class="last" data-en="As soon as it&#x27;s done, it will be here on the site with the rest of the games.">أول ما تخلص، هتلاقيها هنا على الموقع مع باقي الألعاب.</p>
         <a class="pill" href="index.html">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
           ارجع للألعاب
@@ -324,7 +371,7 @@ footer .copy{max-width:100%}
          wakala-shot-1.jpg و wakala-shot-2.jpg و wakala-shot-3.jpg
          (أي اسم تاني: غيّر src هنا). لو الصور مش موجودة، الشريط مش بيبان خالص. -->
     <section class="shots" id="shots" hidden>
-      <h2>من جوه اللعبة</h2>
+      <h2 data-en="Inside the game">من جوه اللعبة</h2>
       <div class="shotsRow">
         <img src="wakala-shot-1.jpg" alt="من جوه الوكالة" loading="lazy" decoding="async">
         <img src="wakala-shot-2.jpg" alt="من جوه الوكالة" loading="lazy" decoding="async">
@@ -334,13 +381,13 @@ footer .copy{max-width:100%}
 
     <footer>
       <div class="social">
-        <a class="soc" href="https://www.instagram.com/magedgamesy8x" target="_blank" rel="noopener">انستجرام</a>
-        <a class="soc" href="https://www.facebook.com/61598173894494/" target="_blank" rel="noopener">فيسبوك</a>
-        <a class="soc" href="https://youtube.com/@magedgames-y8x" target="_blank" rel="noopener">يوتيوب</a>
-        <a class="soc" href="https://www.tiktok.com/@magedgamesy8x" target="_blank" rel="noopener">تيك توك</a>
+        <a class="soc" href="https://www.instagram.com/magedgamesy8x" target="_blank" rel="noopener" data-en="Instagram">انستجرام</a>
+        <a class="soc" href="https://www.facebook.com/61598173894494/" target="_blank" rel="noopener" data-en="Facebook">فيسبوك</a>
+        <a class="soc" href="https://youtube.com/@magedgames-y8x" target="_blank" rel="noopener" data-en="YouTube">يوتيوب</a>
+        <a class="soc" href="https://www.tiktok.com/@magedgamesy8x" target="_blank" rel="noopener" data-en="TikTok">تيك توك</a>
       </div>
-      <b>ألعاب ماجد</b> · كل الألعاب تشتغل على الموبايل من غير تحميل
-      <div class="copy">© 2026 ألعاب ماجد — كل الحقوق محفوظة</div>
+      <b data-en="Maged Games">ألعاب ماجد</b> · كل الألعاب تشتغل على الموبايل من غير تحميل
+      <div class="copy" data-en="© 2026 Maged Games — all rights reserved">© 2026 ألعاب ماجد — كل الحقوق محفوظة</div>
     </footer>
 
   </div>
@@ -359,6 +406,65 @@ footer .copy{max-width:100%}
     im.addEventListener('error', function(){ if(im.parentNode) im.parentNode.removeChild(im); });
   });
 })();
+</script>
+<script id="mg-lang-script">
+(function(){
+  var root=document.documentElement, LK='mg_lang', items=[];
+  var md=document.querySelector('meta[name="description"]');
+  var META={arT:document.title,arD:md?md.getAttribute('content'):'',
+            enT:root.getAttribute('data-title-en')||document.title,
+            enD:root.getAttribute('data-desc-en')||''};
+  function collect(){
+    items=[];
+    Array.prototype.forEach.call(document.querySelectorAll('[data-en]'),function(el){
+      items.push({el:el,kind:'html',ar:el.innerHTML,en:el.getAttribute('data-en')});
+    });
+    ['alt','aria-label','title'].forEach(function(k){
+      Array.prototype.forEach.call(document.querySelectorAll('[data-en-'+k+']'),function(el){
+        items.push({el:el,kind:k,ar:el.getAttribute(k)||'',en:el.getAttribute('data-en-'+k)});
+      });
+    });
+  }
+  function apply(lang){
+    var en=lang==='en';
+    root.lang=en?'en':'ar';
+    root.dir=en?'ltr':'rtl';
+    if(en){root.classList.add('lang-en');}else{root.classList.remove('lang-en');}
+    items.forEach(function(it){
+      if(it.en==null)return;
+      var v=en?it.en:it.ar;
+      if(it.kind==='html'){it.el.innerHTML=v;}else{it.el.setAttribute(it.kind,v);}
+    });
+    document.title=en?META.enT:META.arT;
+    var d=document.querySelector('meta[name="description"]');
+    if(d&&(en?META.enD:META.arD))d.setAttribute('content',en?META.enD:META.arD);
+    var btn=document.getElementById('langBtn');
+    if(btn){btn.textContent=en?'عربي':'EN';btn.setAttribute('aria-label',en?'التبديل للعربي':'Switch to English');}
+    try{localStorage.setItem(LK,en?'en':'ar');}catch(e){}
+  }
+  collect();
+  var q=null,m=/[?&]lang=(ar|en)/.exec(location.search);
+  if(m)q=m[1];
+  var saved='ar';
+  try{saved=q||localStorage.getItem(LK)||'ar';}catch(e){saved=q||'ar';}
+  apply(saved==='en'?'en':'ar');
+  var btn=document.getElementById('langBtn');
+  if(btn)btn.addEventListener('click',function(){apply(root.lang==='en'?'ar':'en');});
+  var burger=document.getElementById('burger'),nav=document.getElementById('mnav');
+  if(burger&&nav){
+    burger.addEventListener('click',function(e){
+      e.stopPropagation();
+      var o=nav.classList.toggle('open');
+      burger.setAttribute('aria-expanded',String(o));
+    });
+    document.addEventListener('click',function(e){
+      if(!nav.classList.contains('open'))return;
+      if(nav.contains(e.target)||burger.contains(e.target))return;
+      nav.classList.remove('open');burger.setAttribute('aria-expanded','false');
+    });
+  }
+})();
+
 </script>
 </body>
 </html>
