@@ -1,0 +1,614 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#120b07">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23d9b96a'/%3E%3Ctext x='32' y='45' font-size='34' font-family='system-ui,sans-serif' font-weight='bold' text-anchor='middle' fill='%232a1a08'%3E%D9%85%3C/text%3E%3C/svg%3E">
+<title>ألعاب ماجد: فلاح الغيط وحكاوي المكوجي</title>
+<meta name="description" content="ألعاب عربية قصيرة تشتغل على الموبايل: فلاح الغيط، وحكاوي المكوجي.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ألعاب ماجد">
+<meta property="og:title" content="ألعاب ماجد: فلاح الغيط وحكاوي المكوجي">
+<meta property="og:description" content="لعبتين عربيتين قصيرتين، مجانًا، بتفتحوا على الموبايل على طول من غير تحميل.">
+<meta property="og:url" content="https://magedgamesy8x-star.github.io/magedgames/">
+<meta property="og:image" content="preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="ألعاب ماجد: فلاح الغيط وحكاوي المكوجي">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ألعاب ماجد: فلاح الغيط وحكاوي المكوجي">
+<meta name="twitter:description" content="لعبتين عربيتين قصيرتين، مجانًا، بتفتحوا على الموبايل على طول من غير تحميل.">
+<meta name="twitter:image" content="preview.jpg">
+<style>
+:root{
+  --bg:#120b07; --bg2:#1a1009; --card:#1e120a; --line:rgba(217,185,106,.26);
+  --acc:#d9b96a; --acc2:#f3d79a; --ink:#efe3cd; --mut:#b79a6a; --dim:#c2ab8e;
+  --r:18px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:radial-gradient(130% 60% at 50% 0%,#2a180d 0%,#150c07 42%,#0d0705 100%) no-repeat,#0d0705;
+  color:var(--ink);line-height:1.6;
+  font-family:system-ui,-apple-system,"Segoe UI","Noto Sans Arabic","Noto Kufi Arabic",Tahoma,Arial,sans-serif;
+  -webkit-font-smoothing:antialiased;
+}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding-inline:max(16px,env(safe-area-inset-left,0px)) max(16px,env(safe-area-inset-right,0px))}
+
+/* ===== header ===== */
+.hdr{position:sticky;top:0;z-index:30;background:rgba(18,11,7,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.hdr .wrap{display:flex;align-items:center;gap:12px;min-height:58px}
+.brand{display:flex;align-items:center;gap:9px;font-weight:800;font-size:19px;color:#fff4de}
+.brand .mark{width:28px;height:28px;border-radius:9px;background:linear-gradient(160deg,#f3d79a,#c79a4d);
+  display:grid;place-items:center;color:#2a1a08;font-size:15px;font-weight:900;flex:none}
+.hdr .go{margin-inline-start:auto;display:inline-flex;align-items:center;gap:6px;background:var(--acc);color:#2a1a08;
+  font-weight:800;font-size:13.5px;padding:7px 15px;border-radius:999px}
+.hdr .go:hover{background:var(--acc2)}
+
+/* ===== hero ===== */
+.hero{padding:28px 0 4px}
+.hero h1{margin:0 0 8px;font-size:clamp(30px,5.4vw,58px);font-weight:800;line-height:1.12;color:#fff4de;letter-spacing:-.3px}
+.hero p:not(.eyebrow){margin:0;color:#e0cba4;font-weight:600;font-size:clamp(15px,2.1vw,20px);line-height:1.6;max-width:40ch}
+
+/* ===== chips ===== */
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 20px}
+.chip{padding:7px 16px;border-radius:999px;background:var(--bg2);border:2px solid var(--line);
+  color:var(--ink);font-weight:800;font-size:14px;transition:background .15s,color .15s,border-color .15s}
+.chip:hover{border-color:var(--acc)}
+.chip.on{background:var(--acc);border-color:var(--acc);color:#2a1a08}
+.chip{white-space:nowrap}
+@media(max-width:400px){.chips{gap:6px;flex-wrap:nowrap}.chip{padding:6px 12px;font-size:13px}}
+
+/* ===== grid ===== */
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+section{scroll-margin-top:74px}
+
+/* featured */
+.feat{position:relative;display:block;grid-column:1/-1;border-radius:20px;overflow:hidden;
+  background:var(--card);border:1px solid var(--line);aspect-ratio:4/3;
+  box-shadow:0 18px 40px rgba(0,0,0,.5);transition:transform .2s,box-shadow .2s}
+.feat img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 44%;
+  transition:transform .4s}
+.feat .scrim{position:absolute;inset:0;background:linear-gradient(0deg,rgba(9,5,2,.97) 0%,rgba(9,5,2,.88) 26%,rgba(9,5,2,.55) 48%,rgba(9,5,2,.06) 74%)}
+.feat .txt{position:absolute;inset-inline:0;bottom:0;padding:14px 15px 15px;display:flex;flex-direction:column;gap:7px}
+.feat h2{margin:0;font-size:clamp(23px,5.8vw,40px);font-weight:800;line-height:1.15;color:#fff6e6;
+  text-shadow:0 3px 18px rgba(0,0,0,.7)}
+.feat .sub{margin:0;color:#e8d6b6;font-size:clamp(12.5px,3.2vw,16.5px);line-height:1.5;max-width:48ch;text-wrap:balance}
+.feat:hover{transform:translateY(-3px);box-shadow:0 22px 48px rgba(0,0,0,.6)}
+.feat:hover img{transform:scale(1.04)}
+
+/* badges */
+.badge{position:absolute;top:11px;inset-inline-start:11px;background:var(--acc);color:#2a1a08;
+  font-weight:800;font-size:11.5px;padding:4px 11px;border-radius:999px;box-shadow:0 6px 14px rgba(0,0,0,.45);z-index:2}
+.badge.ghost{background:rgba(18,11,7,.72);color:var(--acc2);border:1px solid var(--line);box-shadow:none}
+
+/* play pill */
+.pill{display:inline-flex;align-items:center;gap:7px;width:max-content;background:var(--acc);color:#2a1a08;
+  font-weight:800;font-size:13.5px;padding:9px 18px;border-radius:12px;
+  box-shadow:0 6px 16px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.35);transition:background .15s,transform .12s}
+.pill svg{width:15px;height:15px;flex:none}
+.pill:hover{background:var(--acc2)}
+.feat:hover .pill{background:var(--acc2)}
+
+/* small cards */
+.card{display:flex;flex-direction:column;border-radius:var(--r);overflow:hidden;background:linear-gradient(180deg,#20130a,#160d07);
+  border:1px solid var(--line);box-shadow:0 12px 28px rgba(0,0,0,.4);transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-3px);box-shadow:0 18px 34px rgba(0,0,0,.5)}
+.card .thumb{position:relative;aspect-ratio:4/3;overflow:hidden;background:#0f0906}
+.card .thumb img{width:100%;height:100%;object-fit:cover;object-position:center 40%;transition:transform .4s}
+.card:hover .thumb img{transform:scale(1.05)}
+.card .body{padding:10px 11px 12px;display:flex;flex-direction:column;gap:5px;flex:1}
+.card h3{margin:0;font-size:clamp(15px,3.9vw,19px);font-weight:800;color:#ffe9bd;line-height:1.25}
+.card p{margin:0;color:var(--dim);font-size:clamp(11.5px,2.9vw,13.5px);line-height:1.55;text-wrap:balance}
+.card .pill{margin-top:9px;font-size:clamp(11.5px,2.9vw,13.5px);padding:7px 14px}
+
+/* soon card */
+.soon-art{display:grid;place-items:center;background:#120b07;border-bottom:1px dashed rgba(217,185,106,.28)}
+.soon-art svg.bg{position:absolute;inset:-6%;width:112%;height:112%;display:block;filter:blur(1.4px) saturate(1.05)}
+.soon-art::after{content:"";position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(0deg,rgba(9,5,2,.62) 0%,rgba(9,5,2,.10) 48%,rgba(9,5,2,.40) 100%)}
+.soon-art.night::after{background:linear-gradient(0deg,rgba(9,5,2,.35) 0%,rgba(9,5,2,.02) 45%,rgba(9,5,2,.34) 100%)}
+.soon-chip{position:relative;z-index:1;display:inline-flex;align-items:center;gap:6px;
+  background:rgba(18,11,7,.72);border:1px solid rgba(217,185,106,.5);color:#f3d79a;
+  font-weight:800;font-size:12px;padding:6px 14px;border-radius:999px;letter-spacing:.2px;white-space:nowrap}
+.soon-chip.hot{background:rgba(217,185,106,.16);border-color:rgba(243,215,154,.7)}
+
+.card.soon{border-style:dashed;border-color:rgba(217,185,106,.3);box-shadow:none;background:rgba(255,255,255,.015)}
+.card.soon:hover{transform:none;box-shadow:none}
+
+/* banner card: full width right under the featured card, art on the side */
+.card.wide{grid-column:1/-1;flex-direction:row;align-items:stretch}
+.card.wide .thumb{flex:0 0 45%;aspect-ratio:auto;min-height:132px;border-bottom:0;
+  border-inline-end:1px dashed rgba(217,185,106,.28)}
+.card.wide .body{justify-content:center;padding:11px 12px 12px}
+.card.wide .pill{margin-top:7px}
+.card.newgame .thumb{border-bottom:0;border-inline-end:0}
+
+/* ===== surprise list ===== */
+.surprise .lead{margin:-2px 0 14px;color:var(--mut);font-size:13.5px;line-height:1.6;text-wrap:balance}
+.slist{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.srow{display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.02);
+  border:1px solid rgba(217,185,106,.18);border-radius:14px;padding:11px 13px}
+.srow .stxt{min-width:0}
+.srow b{display:block;font-size:clamp(13.5px,3.4vw,15px);font-weight:800;color:#dcc9a6;line-height:1.35}
+.srow small{display:block;margin-top:2px;color:#9d8767;font-size:clamp(11.5px,3vw,12.5px);line-height:1.55}
+.stag{flex:none;margin-inline-start:auto;font-size:11.5px;font-weight:800;padding:4px 11px;border-radius:999px;
+  border:1px solid rgba(217,185,106,.32);color:#c2a675;background:rgba(217,185,106,.06);white-space:nowrap}
+.stag.hot{color:#f3d79a;border-color:rgba(217,185,106,.5);background:rgba(217,185,106,.11)}
+
+/* ===== how ===== */
+.band{margin-top:34px}
+.band h2{font-size:clamp(18px,4.4vw,24px);font-weight:800;margin:0 0 12px;color:var(--acc2)}
+.how{display:grid;gap:10px}
+.how-item{display:flex;gap:11px;align-items:flex-start;background:rgba(255,255,255,.025);border:1px solid var(--line);
+  border-radius:14px;padding:12px 14px}
+.how-item .ic{width:30px;height:30px;flex:none;display:grid;place-items:center;border-radius:9px;
+  background:rgba(217,185,106,.12);color:var(--acc2);font-size:15px;font-weight:800}
+.how-item b{display:block;font-size:14.5px;color:#f0dcb6;font-weight:800}
+.how-item small{color:var(--mut);font-size:12.5px;line-height:1.55;display:block}
+
+.about{margin-top:30px;max-width:52ch}
+.about p{color:var(--dim);font-size:14px;line-height:1.8;margin:0}
+
+footer{margin-top:30px;padding:20px 0 34px;border-top:1px solid rgba(217,185,106,.16);
+  color:#9d8560;font-size:12.5px;line-height:1.9}
+footer b{color:#c9a86a;font-weight:700}
+
+@media(min-width:720px){
+  .feat{aspect-ratio:21/9;max-height:470px}
+  .grid{gap:16px;grid-template-columns:repeat(2,minmax(0,1fr))}
+  .card.wide .thumb{flex:0 0 42%;min-height:224px}
+  .card.wide .body{padding:18px 22px;gap:8px}
+  .card.wide h3{font-size:clamp(20px,2.2vw,26px)}
+  .card.wide p{font-size:15px;max-width:46ch}
+  .card .body{padding:14px 15px 16px;gap:7px}
+  .how{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .how-item{flex-direction:column;gap:8px}
+  .about p{font-size:15px}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .feat,.feat img,.card,.card .thumb img{transition:none}
+}
+/* ==== لينكات القنوات في الفوتر ==== */
+footer .social{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px}
+footer .soc{display:inline-flex;align-items:center;border:1px solid rgba(217,185,106,.32);
+  background:rgba(217,185,106,.07);color:#d9b96a;font-weight:700;font-size:12.5px;
+  padding:6px 14px;border-radius:999px;text-decoration:none}
+footer .soc:hover{background:rgba(217,185,106,.16);border-color:rgba(243,215,154,.6);color:#f3d79a}
+@media(max-width:430px){footer .social{gap:5px}footer .soc{padding:6px 9px;font-size:11.5px}}
+@media(max-width:380px){footer .social{gap:4px}footer .soc{padding:5px 8px;font-size:11px}}
+footer .copy{margin:8px 0 0;font-size:11.5px;color:#8a7350}
+</style>
+<script>try{var q=/[?&]lang=(ar|en)/.exec(location.search);var l=q?q[1]:localStorage.getItem('mg_lang');if(l==='en'){document.documentElement.lang='en';document.documentElement.dir='ltr';}}catch(e){}</script>
+</head>
+<body>
+
+<div id="fbhint" style="display:none;position:fixed;top:0;inset-inline:0;z-index:9999;background:#1d130b;border-bottom:2px solid #d9b96a;color:#f3d79a;font-family:system-ui,sans-serif;font-size:15px;line-height:1.6;padding:12px 44px 12px 14px;text-align:start">
+<span data-en="If the game does not open, tap ⋯ at the top and choose &quot;Open in browser&quot;.">لو اللعبة مش شغالة، دوس على ⋯ فوق واختار «فتح في المتصفح».</span>
+<button onclick="document.getElementById('fbhint').remove()" aria-label="قفل" data-en-aria="Close" style="position:absolute;top:6px;inset-inline-end:8px;background:none;border:0;color:#f3d79a;font-size:20px;line-height:1;padding:6px 8px;cursor:pointer">×</button>
+</div>
+<script>
+(function(){try{var ua=navigator.userAgent||'';if(/FBAN|FBAV|FB_IAB|Instagram|Line\/|Messenger/i.test(ua)){var h=document.getElementById('fbhint');if(h){h.style.display='block';document.body.style.paddingTop='64px';}}}catch(e){}})();
+</script>
+
+<header class="hdr">
+  <div class="wrap">
+    <a class="brand" href="index.html"><span class="mark" data-en="M">م</span><span data-en="Maged Games">ألعاب ماجد</span></a>
+    <a class="art" href="articles.html" data-en="Articles">مقالات</a>
+    <a class="go" href="falah.html" data-en="Play now">العب دلوقتي</a>
+    <button class="uibtn lang" id="langBtn" type="button" aria-label="Switch to English">EN</button>
+    <button class="uibtn burger" id="burger" type="button" aria-expanded="false" aria-controls="mnav" aria-label="القائمة" data-en-aria="Menu">☰</button>
+    <nav class="mnav" id="mnav">
+      <a class="play" href="falah.html" data-en="Play now">العب دلوقتي</a>
+      <a href="index.html" aria-current="page" data-en="Home">الرئيسية</a>
+      <a href="falah.html" data-en="Falah El Geet">فلاح الغيط</a>
+      <a href="mekwagi.html" data-en="Mekwagi Stories">حكاوي المكوجي</a>
+      <a href="newgame.html" data-en="El Wakala">الوكالة</a>
+      <a href="articles.html" data-en="Articles">مقالات</a>
+      <a href="design.html" data-en="Make a game">صمّم لعبتك</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+
+    <div class="hero">
+      <p class="eyebrow" data-en="Short Arabic games · Free · No download">ألعاب عربية قصيرة · مجانًا · من غير تحميل</p>
+      <h1 data-en="Stories from the fields">حكايات من أرض الغيط</h1>
+      <p data-en="Short Arabic games that open in the browser on mobile and desktop, with no download and no account.">ألعاب عربية قصيرة، بتفتح في المتصفح على الموبايل والكمبيوتر، من غير تحميل ولا حساب.</p>
+    </div>
+
+    <nav class="chips" aria-label="أقسام">
+      <a class="chip on" href="#games" data-en="Games">الألعاب</a>
+      <a class="chip" href="#how" data-en="How to play">إزاي تلعب</a>
+      <a class="chip" href="#about" data-en="About">عن الألعاب</a>
+      <a class="chip" href="design.html" data-en="Make a game">صمّم لعبتك</a>
+    </nav>
+
+    <section id="games">
+      <div class="grid">
+
+        <a class="feat" href="falah.html">
+          <img src="falah.jpg" alt="فلاح الغيط: زقاق في القرية وقت الغروب" data-en-alt="Falah El Geet: a village alley at sunset" width="1600" height="900" loading="eager" fetchpriority="high">
+          <span class="scrim"></span>
+          <span class="badge" data-en="Season one">الموسم الأول</span>
+          <div class="txt">
+            <h2 data-en="Falah El Geet">فلاح الغيط</h2>
+            <p class="sub" data-en="Twelve days on grandfather Mohamed's plot: plant, sell at the market, and deliver what people ordered.">١٢ يوم في فدان الجد محمد: ازرع، فاصل في السوق، وسلّم طلبات الناس.</p>
+            <span class="pill">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+              <span data-en="Play Falah El Geet">العب فلاح الغيط</span>
+            </span>
+          </div>
+        </a>
+
+        <a class="card wide newgame" href="newgame.html">
+          <div class="thumb soon-art night">
+            <svg class="bg" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+              <defs>
+                <linearGradient id="newSky" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#100a06"/>
+                  <stop offset="30%" stop-color="#2e1c0c"/>
+                  <stop offset="58%" stop-color="#7d4f1c"/>
+                  <stop offset="74%" stop-color="#b47a2e"/>
+                  <stop offset="100%" stop-color="#150d07"/>
+                </linearGradient>
+                <radialGradient id="newMoon" cx="50%" cy="50%" r="50%">
+                  <stop offset="0" stop-color="#fdf0cd" stop-opacity=".95"/>
+                  <stop offset="34%" stop-color="#f3d79a" stop-opacity=".3"/>
+                  <stop offset="100%" stop-color="#f3d79a" stop-opacity="0"/>
+                </radialGradient>
+                <g id="palm2" fill="none" stroke="#0a0603" stroke-linecap="round">
+                  <path d="M0 0 C-5 -40 -3 -78 0 -112" stroke-width="8"/>
+                  <g stroke-width="7">
+                    <path d="M0 -112 Q-34 -132 -62 -124"/>
+                    <path d="M0 -112 Q-40 -112 -64 -96"/>
+                    <path d="M0 -112 Q-24 -142 -36 -164"/>
+                    <path d="M0 -112 Q24 -142 36 -164"/>
+                    <path d="M0 -112 Q40 -112 64 -96"/>
+                    <path d="M0 -112 Q34 -132 62 -124"/>
+                  </g>
+                </g>
+              </defs>
+              <rect width="400" height="300" fill="url(#newSky)"/>
+              <g fill="#fdf0cd" opacity=".55">
+                <circle cx="38" cy="30" r="1.6"/><circle cx="96" cy="52" r="1.2"/><circle cx="150" cy="22" r="1.3"/>
+                <circle cx="206" cy="44" r="1.1"/><circle cx="360" cy="30" r="1.4"/><circle cx="76" cy="74" r="1.1"/>
+              </g>
+              <circle cx="286" cy="58" r="88" fill="url(#newMoon)"/>
+              <circle cx="286" cy="58" r="17" fill="#fdf0cd" opacity=".6"/>
+              <use href="#palm2" transform="translate(44 196) scale(.95)"/>
+              <use href="#palm2" transform="translate(362 196) scale(.8) scale(-1 1)"/>
+              <g fill="#0a0603">
+                <path d="M0 196h400v104H0z"/>
+                <path d="M74 196v-56h62v56z"/>
+                <path d="M148 196v-34h44v34z"/>
+                <path d="M198 196v-30c0-20 17-34 38-34s38 14 38 34v30z"/>
+                <path d="M284 196v-62h58v62z"/>
+                <path d="M352 196v-40h44v40z"/>
+                <path d="M230 132c-2-9 1-13 3-18 1 5 5 9 3 18z"/>
+              </g>
+              <g fill="#f7d79a" opacity=".6">
+                <rect x="88" y="156" width="9" height="10"/>
+                <rect x="118" y="156" width="9" height="10"/>
+                <rect x="300" y="150" width="9" height="10"/>
+                <rect x="326" y="164" width="9" height="10"/>
+                <rect x="214" y="172" width="9" height="10"/>
+                <rect x="240" y="172" width="9" height="10"/>
+              </g>
+            </svg>
+            <span class="soon-chip hot" data-en="Surprise">مفاجأة</span>
+          </div>
+          <div class="body">
+            <h3 data-en="El Wakala">الوكالة</h3>
+            <p data-en="A new game from the same El Geet world.">لعبة جديدة من نفس عالم الغيط.</p>
+            <span class="pill">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+              <span data-en="Read more">اعرف أكتر</span>
+            </span>
+          </div>
+        </a>
+
+        <div class="card soon">
+          <div class="thumb soon-art">
+            <svg class="bg" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+              <defs>
+                <linearGradient id="soonSky" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#2b1a0c"/>
+                  <stop offset="40%" stop-color="#6b4318"/>
+                  <stop offset="62%" stop-color="#8a5a20"/>
+                  <stop offset="100%" stop-color="#150d07"/>
+                </linearGradient>
+                <radialGradient id="soonSun" cx="50%" cy="50%" r="50%">
+                  <stop offset="0" stop-color="#f7e3b4" stop-opacity=".85"/>
+                  <stop offset="55%" stop-color="#f3d79a" stop-opacity=".35"/>
+                  <stop offset="100%" stop-color="#f3d79a" stop-opacity="0"/>
+                </radialGradient>
+                <g id="palm" fill="none" stroke="#100a05" stroke-linecap="round">
+                  <path d="M0 0 C-4 -38 -3 -76 0 -112" stroke-width="7"/>
+                  <g stroke-width="6">
+                    <path d="M0 -112 Q-34 -132 -62 -124"/>
+                    <path d="M0 -112 Q-40 -112 -64 -96"/>
+                    <path d="M0 -112 Q-24 -142 -36 -164"/>
+                    <path d="M0 -112 Q24 -142 36 -164"/>
+                    <path d="M0 -112 Q40 -112 64 -96"/>
+                    <path d="M0 -112 Q34 -132 62 -124"/>
+                  </g>
+                </g>
+              </defs>
+              <rect width="400" height="300" fill="url(#soonSky)"/>
+              <circle cx="210" cy="186" r="120" fill="url(#soonSun)"/>
+              <g stroke="#150d07" fill="none" opacity=".55">
+                <path d="M200 198 L20 300" stroke-width="2.4"/>
+                <path d="M200 198 L130 300" stroke-width="1.8"/>
+                <path d="M200 198 L270 300" stroke-width="1.8"/>
+                <path d="M200 198 L380 300" stroke-width="2.4"/>
+                <path d="M0 222 Q200 212 400 222" stroke-width="2.2"/>
+                <path d="M0 254 Q200 242 400 254" stroke-width="2.2"/>
+                <path d="M0 290 Q200 276 400 290" stroke-width="2.2"/>
+              </g>
+              <rect y="190" width="400" height="12" fill="#120b07" opacity=".45"/>
+              <use href="#palm" transform="translate(58 202) scale(.92)"/>
+              <use href="#palm" transform="translate(352 202) scale(.72) scale(-1 1)"/>
+            </svg>
+            <span class="soon-chip" data-en="Coming soon">قريباً</span>
+          </div>
+          <div class="body">
+            <h3 data-en="Season two">الموسم التاني</h3>
+            <p data-en="The rest of Falah El Geet, still in the works.">تكملة فلاح الغيط، لسه بنجهزها.</p>
+          </div>
+        </div>
+
+        <a class="card" href="mekwagi.html">
+          <div class="thumb">
+            <img src="mekwagi.jpg" alt="حكاوي المكوجي: أب وابنه في محل مكوجي" data-en-alt="Mekwagi Stories: a father and his son in a laundry shop" width="1200" height="900" loading="lazy">
+            <span class="badge" data-en="New">جديد</span>
+          </div>
+          <div class="body">
+            <h3 data-en="Mekwagi Stories">حكاوي المكوجي</h3>
+            <p data-en="A laundry man in one alley, and the rent is due in 3 days. Iron, fight the stains, and hear the story of every shirt.">مكوجي في حارة، والإيجار بعد ٣ أيام. اكوي، عالج البقع، واسمع حكاية كل قميص.</p>
+            <span class="pill">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+              <span data-en="Play">العب</span>
+            </span>
+          </div>
+        </a>
+
+        <a class="card" href="articles.html">
+          <div class="thumb">
+            <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false" style="position:absolute;inset:0;width:100%;height:100%;display:block">
+              <defs>
+                <linearGradient id="artBg" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#241509"/>
+                  <stop offset="60%" stop-color="#160d07"/>
+                  <stop offset="100%" stop-color="#0d0705"/>
+                </linearGradient>
+                <radialGradient id="artGlow" cx="50%" cy="50%" r="50%">
+                  <stop offset="0" stop-color="#f3d79a" stop-opacity=".34"/>
+                  <stop offset="62%" stop-color="#d9b96a" stop-opacity=".10"/>
+                  <stop offset="100%" stop-color="#d9b96a" stop-opacity="0"/>
+                </radialGradient>
+              </defs>
+              <rect width="400" height="300" fill="url(#artBg)"/>
+              <ellipse cx="200" cy="150" rx="200" ry="140" fill="url(#artGlow)"/>
+              <g opacity=".92">
+                <rect x="46" y="130" width="26" height="78" rx="3" fill="#7a5528"/>
+                <rect x="77" y="114" width="20" height="94" rx="3" fill="#c9a86a"/>
+                <rect x="102" y="142" width="30" height="66" rx="3" fill="#e2d0aa"/>
+                <rect x="137" y="106" width="22" height="102" rx="3" fill="#a87c38"/>
+                <rect x="164" y="128" width="26" height="80" rx="3" fill="#c9a86a"/>
+                <g transform="rotate(-9 212 208)">
+                  <rect x="196" y="122" width="24" height="86" rx="3" fill="#e8d7b3"/>
+                  <rect x="202" y="140" width="12" height="6" rx="3" fill="#b39a6f"/>
+                  <rect x="202" y="154" width="12" height="6" rx="3" fill="#b39a6f"/>
+                  <rect x="202" y="168" width="12" height="6" rx="3" fill="#b39a6f"/>
+                </g>
+                <rect x="228" y="136" width="26" height="72" rx="3" fill="#d9b96a"/>
+                <rect x="259" y="120" width="20" height="88" rx="3" fill="#6d4a22"/>
+                <rect x="284" y="144" width="30" height="64" rx="3" fill="#c9a86a"/>
+                <rect x="319" y="112" width="22" height="96" rx="3" fill="#e2d0aa"/>
+                <rect x="346" y="134" width="26" height="74" rx="3" fill="#a87c38"/>
+              </g>
+              <g fill="#2a1a0d" opacity=".55">
+                <rect x="77" y="150" width="20" height="4"/>
+                <rect x="137" y="150" width="22" height="4"/>
+                <rect x="228" y="170" width="26" height="4"/>
+                <rect x="319" y="160" width="22" height="4"/>
+              </g>
+              <rect x="0" y="206" width="400" height="9" fill="#3d2612"/>
+              <rect x="0" y="215" width="400" height="85" fill="#120b07"/>
+              <rect x="0" y="215" width="400" height="2" fill="#5a3a1c" opacity=".7"/>
+            </svg>
+            <span class="badge ghost" data-en="Articles">مقالات</span>
+          </div>
+          <div class="body">
+            <h3 data-en="Stories from the El Geet world">مقالات من عالم الغيط</h3>
+            <p data-en="Short pieces: the land of Falah El Geet, the wakala that is coming, and how a game gets made.">حكايات قصيرة: أرض فلاح الغيط، والوكالة اللي جاية، وإزاي اللعبة بتتعمل.</p>
+            <span class="pill">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 5.5 20 12l-6.5 6.5-1.4-1.4 4.1-4.1H4v-2h12.2l-4.1-4.1z"/></svg>
+              <span data-en="Read the articles">اقرا المقالات</span>
+            </span>
+          </div>
+        </a>
+
+      </div>
+    </section>
+
+    <section class="band surprise" id="surprise">
+      <h2 data-en="Coming up">قائمة المفاجأة</h2>
+      <p class="lead" data-en="Things on the way, not available yet.">حاجات لسه في الطريق، مش متاحة دلوقتي.</p>
+      <ul class="slist">
+        <li class="srow">
+          <div class="stxt"><b data-en="Season two, Falah El Geet">الموسم التاني، فلاح الغيط</b><small data-en="The rest of the story, still in the works">تكملة الحكاية، لسه بنجهزها</small></div>
+          <span class="stag" data-en="Coming soon">قريباً</span>
+        </li>
+        <li class="srow">
+          <div class="stxt"><b data-en="Mekwagi Stories update">تحديث حكاوي المكوجي</b><small data-en="New ironing days and things you have not seen">أيام كوي جديدة وحاجات مش موجودة</small></div>
+          <span class="stag" data-en="In the works">في الشغل</span>
+        </li>
+      </ul>
+    </section>
+
+    <section class="band" id="how">
+      <h2 data-en="How to play">إزاي تلعب</h2>
+      <div class="how">
+        <div class="how-item"><span class="ic">١</span><div><b data-en="Free, all of it">مجانًا كلها</b><small data-en="No account and no download. Tap play and go.">من غير حساب ومن غير تحميل. دوس العب وخلاص.</small></div></div>
+        <div class="how-item"><span class="ic">٢</span><div><b data-en="Phone or computer">على الموبايل والكمبيوتر</b><small data-en="The game opens in the browser straight away. Best with the phone turned sideways.">اللعبة بتفتح في المتصفح على طول. الأحسن تلفّ الموبايل بالعرض.</small></div></div>
+        <div class="how-item"><span class="ic">٣</span><div><b data-en="Not opening inside Facebook?">مش فاتحة جوه فيسبوك؟</b><small data-en="Tap ⋯ at the top and choose Open in browser, and it will work.">دوس على ⋯ فوق واختار «فتح في المتصفح»، وهتشتغل عادي.</small></div></div>
+      </div>
+    </section>
+
+    <section class="band about" id="about">
+      <h2 data-en="About the games">عن الألعاب</h2>
+      <p data-en="Two short games from one world: a grandfather's land in the fields, and an alley with a laundry shop. Each game finishes in one sitting and keeps your progress on your device.">لعبتين قصيرتين من عالم واحد: أرض جدّ في الغيط، وحارة فيها محل مكوجي. كل لعبة بتخلص في جلسة واحدة، وبتحفظ اللي وصلت له على جهازك.</p>
+    </section>
+
+    <section class="band">
+      <h2 data-en="Want a game?">عايز لعبة؟</h2>
+      <p class="lead" data-en="I build mobile games in Egyptian Arabic that open straight from a link.">بشتغل على ألعاب موبايل بالعربي المصري، بتفتح من اللينك على طول.</p>
+      <a class="pill" href="design.html"><span data-en="Game design">تصميم الألعاب</span> <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 5.5 20 12l-6.5 6.5-1.4-1.4 4.1-4.1H4v-2h12.2l-4.1-4.1z"/></svg></a>
+    </section>
+
+    <footer>
+      <div class="social">
+        <a class="soc" href="https://www.instagram.com/magedgamesy8x" target="_blank" rel="noopener" data-en="Instagram">انستجرام</a>
+        <a class="soc" href="https://www.facebook.com/61598173894494/" target="_blank" rel="noopener" data-en="Facebook">فيسبوك</a>
+        <a class="soc" href="https://youtube.com/@magedgames-y8x" target="_blank" rel="noopener" data-en="YouTube">يوتيوب</a>
+        <a class="soc" href="https://www.tiktok.com/@magedgamesy8x" target="_blank" rel="noopener" data-en="TikTok">تيك توك</a>
+        <a class="soc" href="articles.html" data-en="Articles">مقالات</a>
+      </div>
+      <b data-en="Maged Games">ألعاب ماجد</b> <span data-en="· every game runs on your phone, no download">· كل الألعاب تشتغل على الموبايل من غير تحميل</span>
+      <div class="copy" data-en="© 2026 Maged Games — all rights reserved">© 2026 ألعاب ماجد — كل الحقوق محفوظة</div>
+    </footer>
+
+  </div>
+</main>
+
+<script>
+(function(){
+  var chips=[].slice.call(document.querySelectorAll('.chip'));
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('on')});
+      c.classList.add('on');
+    });
+  });
+})();
+</script>
+
+<style id="stackfix">
+.grid{grid-template-columns:1fr!important}
+.card{flex-direction:row!important;align-items:stretch}
+.card .thumb{flex:0 0 40%!important;aspect-ratio:auto!important;min-height:132px}
+.card .body{padding:14px 16px!important;justify-content:center}
+.card.wide .thumb{flex:0 0 40%!important;min-height:132px!important}
+.card.wide .body{padding:14px 16px!important}
+.card h3{font-size:clamp(16px,4.4vw,20px)!important}
+@media(min-width:720px){.grid{grid-template-columns:1fr!important}}
+</style>
+
+<style id="artnav">
+.band .lead{margin:-2px 0 12px;color:var(--mut);font-size:13.5px;line-height:1.65;max-width:54ch;text-wrap:balance}
+@media(max-width:470px){.chips{gap:4px}.chip{padding:6px 8px;font-size:12px}}
+@media(max-width:359px){.chips{flex-wrap:wrap}}
+.hdr .brand,.hdr .go{white-space:nowrap}
+.hdr .art{font-weight:800;font-size:13.5px;color:var(--acc2);white-space:nowrap;flex:none;
+  padding-inline-start:11px;border-inline-start:1px solid rgba(217,185,106,.34);line-height:1.1}
+.hdr .art:hover{color:#fff4de;border-color:var(--acc)}
+@media(max-width:430px){
+  .hdr .wrap{gap:8px}
+  .hdr .art{font-size:12.5px;padding-inline-start:8px}
+}
+@media(max-width:359px){.hdr .art{display:none}}
+</style>
+<style id="uifix">
+/* العناصر التلاتة الجديدة: زرار القائمة، زرار EN، شريط الهيرو */
+.hero .eyebrow{display:inline-flex;align-items:center;gap:8px;margin:0 0 12px;max-width:none;
+  background:rgba(217,185,106,.10);border:1px solid rgba(217,185,106,.45);color:var(--acc2);
+  font-weight:700;font-size:12.5px;line-height:1.5;padding:5px 14px;border-radius:999px}
+.hdr .wrap{flex-wrap:wrap}
+.uibtn{display:inline-grid;place-items:center;flex:none;cursor:pointer;padding:0;
+  background:var(--card);border:1px solid var(--line);color:#fff4de;border-radius:12px;
+  width:36px;height:36px;font-size:16px;line-height:1}
+.uibtn:hover{border-color:var(--acc);color:#fff}
+.hdr .lang{width:auto;padding:0 11px;font-size:12.5px;font-weight:800;color:var(--acc2);border-color:rgba(217,185,106,.45)}
+.hdr .lang:hover{background:rgba(217,185,106,.14);color:var(--acc2)}
+.mnav{display:none;flex:1 0 100%;flex-direction:column;gap:2px;padding:6px 0 10px;border-top:1px solid var(--line)}
+.mnav.open{display:flex}
+.mnav a{display:block;padding:9px 12px;border-radius:12px;font-weight:700;font-size:14.5px;color:var(--ink)}
+.mnav a:hover{background:var(--card)}
+.mnav a[aria-current="page"]{background:var(--card);color:var(--acc2)}
+@media(max-width:520px){.hdr .art{display:none}}
+.hdr .wrap{gap:10px}
+.hdr .brand{min-width:0}
+.hdr .brand>span:last-child{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mnav .play{display:none}
+@media(max-width:520px){
+  .hdr .wrap{gap:8px;min-height:54px}
+  .hdr .brand{font-size:16.5px;gap:7px}
+  .hdr .brand .mark{width:26px;height:26px;border-radius:8px;font-size:14px}
+  .hdr .go{display:none}
+  .hdr .lang{width:auto;height:32px;font-size:11.5px;padding:0 9px;margin-inline-start:auto}
+  .uibtn{width:32px;height:32px;border-radius:10px;font-size:15px}
+  .mnav .play{display:block;margin:0 0 4px;text-align:center;background:var(--acc);color:#2a1a08;font-weight:800}
+  .mnav .play:hover{background:var(--acc2)}
+}
+</style>
+<script>
+(function(){
+  var META={
+    ar:{title:'ألعاب ماجد: فلاح الغيط وحكاوي المكوجي',desc:'ألعاب عربية قصيرة تشتغل على الموبايل: فلاح الغيط، وحكاوي المكوجي.'},
+    en:{title:'Maged Games: Falah El Geet and Mekwagi Stories',desc:'Short Arabic games that run on your phone: Falah El Geet and Mekwagi Stories.'}
+  };
+  var LK='mg_lang',items=[];
+  function collect(){
+    items=[];
+    Array.prototype.forEach.call(document.querySelectorAll('[data-en]'),function(el){
+      items.push({el:el,kind:'html',ar:el.innerHTML,en:el.getAttribute('data-en')});
+    });
+    ['alt','aria-label','title'].forEach(function(k){
+      Array.prototype.forEach.call(document.querySelectorAll('[data-en-'+k+']'),function(el){
+        items.push({el:el,kind:k,ar:el.getAttribute(k)||'',en:el.getAttribute('data-en-'+k)});
+      });
+    });
+  }
+  function apply(lang){
+    var en=lang==='en',root=document.documentElement;
+    root.lang=en?'en':'ar'; root.dir=en?'ltr':'rtl';
+    items.forEach(function(it){
+      if(it.en==null)return;
+      var v=en?it.en:it.ar;
+      if(it.kind==='html'){it.el.innerHTML=v;}else{it.el.setAttribute(it.kind,v);}
+    });
+    document.title=en?META.en.title:META.ar.title;
+    var md=document.querySelector('meta[name="description"]');
+    if(md)md.setAttribute('content',en?META.en.desc:META.ar.desc);
+    var btn=document.getElementById('langBtn');
+    if(btn){btn.textContent=en?'عربي':'EN';btn.setAttribute('aria-label',en?'التبديل للعربي':'Switch to English');}
+    try{localStorage.setItem(LK,en?'en':'ar');}catch(e){}
+  }
+  collect();
+  var q=null,m=/[?&]lang=(ar|en)/.exec(location.search);
+  if(m)q=m[1];
+  var saved='ar';
+  try{saved=q||localStorage.getItem(LK)||'ar';}catch(e){saved=q||'ar';}
+  apply(saved==='en'?'en':'ar');
+  var btn=document.getElementById('langBtn');
+  if(btn)btn.addEventListener('click',function(){apply(document.documentElement.lang==='en'?'ar':'en');});
+  var burger=document.getElementById('burger'),nav=document.getElementById('mnav');
+  if(burger&&nav){
+    burger.addEventListener('click',function(){
+      var o=nav.classList.toggle('open');
+      burger.setAttribute('aria-expanded',String(o));
+    });
+  }
+})();
+</script>
+</body>
+</html>
