@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ar" dir="rtl">
+<html lang="ar" dir="rtl" data-title-en="Mobile game design | Maged Games" data-desc-en="I build mobile games in Egyptian Arabic that open from a link. Here is how I think about a game, and what I can build.">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -253,6 +253,68 @@ footer .copy{margin:8px 0 0;font-size:11.5px;color:#8a7350}
   box-shadow:0 8px 20px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.5)}
 .contact .soc.primary:hover{background:linear-gradient(180deg,#fdecc8,#e8ca83)}
 </style>
+<style id="mg-hdr-css">
+.hdr,.hdr *{box-sizing:border-box}
+.hdr{position:sticky;top:0;z-index:30;background:rgba(18,11,7,.92);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid rgba(217,185,106,.26)}
+.hdr .wrap{max-width:1080px;margin:0 auto;padding:0 16px;display:flex;align-items:center;gap:10px;min-height:58px;flex-wrap:wrap}
+.hdr .brand{display:flex;align-items:center;gap:9px;font-weight:800;font-size:19px;color:#fff4de;text-decoration:none;min-width:0;white-space:nowrap}
+.hdr .brand .mark{width:28px;height:28px;border-radius:9px;background:linear-gradient(160deg,#f3d79a,#c79a4d);display:grid;place-items:center;color:#2a1a08;font-size:15px;font-weight:900;flex:none}
+.hdr .brand>span:last-child{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hdr .art{font-weight:800;font-size:13.5px;color:#f3d79a;white-space:nowrap;flex:none;padding-inline-start:11px;border-inline-start:1px solid rgba(217,185,106,.34);line-height:1.1;text-decoration:none}
+.hdr .art:hover{color:#fff4de}
+.hdr .go{margin-inline-start:auto;display:inline-flex;align-items:center;gap:6px;background:#d9b96a;color:#2a1a08;font-weight:800;font-size:13.5px;padding:7px 15px;border-radius:999px;white-space:nowrap;text-decoration:none}
+.hdr .go:hover{background:#f3d79a}
+.hdr .uibtn{display:inline-grid;place-items:center;flex:none;cursor:pointer;padding:0;background:#1e120a;border:1px solid rgba(217,185,106,.26);color:#fff4de;border-radius:12px;width:36px;height:36px;font-size:16px;line-height:1;font-family:inherit}
+.hdr .uibtn:hover{border-color:#d9b96a;color:#fff}
+.hdr .lang{width:auto;padding:0 11px;font-size:12.5px;font-weight:800;color:#f3d79a;border-color:rgba(217,185,106,.45)}
+.hdr .lang:hover{background:rgba(217,185,106,.14);color:#f3d79a}
+.hdr .mnav{display:none;flex:1 0 100%;flex-direction:column;gap:2px;padding:6px 0 10px;border-top:1px solid rgba(217,185,106,.26)}
+.hdr .mnav.open{display:flex}
+.hdr .mnav a{display:block;padding:9px 12px;border-radius:12px;font-weight:700;font-size:14.5px;color:#efe3cd;text-decoration:none}
+.hdr .mnav a:hover{background:#1e120a}
+.hdr .mnav a[aria-current="page"]{background:#1e120a;color:#f3d79a}
+.hdr .mnav .play{display:none}
+@media(max-width:520px){
+ .hdr .wrap{gap:8px;min-height:54px}
+ .hdr .brand{font-size:16.5px;gap:7px}
+ .hdr .brand .mark{width:26px;height:26px;border-radius:8px;font-size:14px}
+ .hdr .art{display:none}
+ .hdr .go{display:none}
+ .hdr .uibtn{width:32px;height:32px;border-radius:10px;font-size:15px}
+ .hdr .lang{width:auto;height:32px;font-size:11.5px;padding:0 9px;margin-inline-start:auto}
+ .hdr .mnav .play{display:block;margin:0 0 4px;text-align:center;background:#d9b96a;color:#2a1a08;font-weight:800}
+}
+html.lang-en [data-ar-block]{direction:rtl}
+
+</style>
+<script>try{var q=/[?&]lang=(ar|en)/.exec(location.search);var l=q?q[1]:localStorage.getItem("mg_lang");if(l==="en"){document.documentElement.lang="en";document.documentElement.dir="ltr";document.documentElement.classList.add("lang-en");}}catch(e){}</script>
+<style id="mg-design-css">
+.pkgs{display:grid;gap:12px;grid-template-columns:1fr}
+@media(min-width:760px){.pkgs{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.pkg{display:flex;flex-direction:column;gap:8px;padding:16px;border-radius:18px;border:1px solid rgba(217,185,106,.26);background:linear-gradient(180deg,#20130a,#160d07);box-shadow:0 12px 28px rgba(0,0,0,.4)}
+.pkg h3{margin:0;font-size:clamp(16px,4vw,19px);font-weight:800;color:#ffe9bd;line-height:1.3}
+.pkg p{margin:0;color:#c2ab8e;font-size:14px;line-height:1.7}
+.pkg-meta{margin-top:auto;display:flex;flex-wrap:wrap;gap:10px;padding-top:10px;border-top:1px dashed rgba(217,185,106,.25)}
+.pkg-line{display:inline-flex;align-items:center;gap:6px;font-size:13px;color:#b79a6a}
+.pkg-line i{font-style:normal}
+.pkg-line b{color:#f3d79a;font-weight:800}
+.pkg .pill{width:100%;justify-content:center;margin-top:10px;border:0;cursor:pointer;font-family:inherit;font-size:13.5px;padding:9px 18px}
+.form{display:grid;gap:12px;padding:16px;border-radius:18px;border:1px solid rgba(217,185,106,.26);background:rgba(255,255,255,.02)}
+.form label{display:block;margin:0 0 6px;font-weight:800;font-size:14px;color:#f3d79a}
+.form input,.form select,.form textarea{width:100%;box-sizing:border-box;font-family:inherit;font-size:15px;padding:11px 12px;border-radius:12px;border:1px solid rgba(217,185,106,.3);background:#140d08;color:#efe3cd}
+.form textarea{resize:vertical;line-height:1.7}
+.form input:focus,.form select:focus,.form textarea:focus{outline:2px solid rgba(217,185,106,.45);outline-offset:1px}
+.form .row{display:grid;gap:12px}
+@media(min-width:620px){.form .row{grid-template-columns:1fr 1fr}}
+.form .actions{display:flex;flex-wrap:wrap;gap:8px}
+.form .actions .pill{border:0;cursor:pointer;font-family:inherit;font-size:13.5px;padding:9px 18px}
+.btn-ghost{display:inline-flex;align-items:center;gap:7px;background:transparent;border:1px solid rgba(217,185,106,.45);color:#f3d79a;font-weight:800;font-size:13.5px;padding:9px 18px;border-radius:12px;cursor:pointer;font-family:inherit}
+.btn-ghost:hover{background:rgba(217,185,106,.12)}
+.preview{display:none;padding:12px 14px;border-radius:14px;border:1px dashed rgba(217,185,106,.35);background:#140d08;color:#e8d3a8;font-size:14px;line-height:1.8;white-space:pre-wrap;word-break:break-word}
+.preview.show{display:block}
+.hint{margin:0;color:#b79a6a;font-size:12.5px;line-height:1.6}
+@media(max-width:520px){.band{margin-top:26px}}
+</style>
 </head>
 
 <body>
@@ -265,27 +327,38 @@ footer .copy{margin:8px 0 0;font-size:11.5px;color:#8a7350}
 </script>
 <header class="hdr">
   <div class="wrap">
-    <a class="brand" href="index.html"><span class="mark">م</span>ألعاب ماجد</a>
-    <a class="art" href="articles.html">مقالات</a>
-    <a class="go" href="falah.html">العب دلوقتي</a>
+    <a class="brand" href="index.html"><span class="mark" data-en="M">م</span><span data-en="Maged Games">ألعاب ماجد</span></a>
+    <a class="art" href="articles.html" data-en="Articles">مقالات</a>
+    <a class="go" href="falah.html" data-en="Play now">العب دلوقتي</a>
+    <button class="uibtn lang" id="langBtn" type="button" aria-label="Switch to English">EN</button>
+    <button class="uibtn burger" id="burger" type="button" aria-expanded="false" aria-controls="mnav" aria-label="القائمة" data-en-aria="Menu">☰</button>
+    <nav class="mnav" id="mnav">
+      <a class="play" href="falah.html" data-en="Play now">العب دلوقتي</a>
+      <a href="index.html" data-en="Home">الرئيسية</a>
+      <a href="falah.html" data-en="Falah El Geet">فلاح الغيط</a>
+      <a href="mekwagi.html" data-en="Mekwagi Stories">حكاوي المكوجي</a>
+      <a href="newgame.html" data-en="El Wakala">الوكالة</a>
+      <a href="articles.html" data-en="Articles">مقالات</a>
+      <a href="design.html" aria-current="page" data-en="Make a game">صمّم لعبتك</a>
+    </nav>
   </div>
 </header>
 <main>
   <div class="wrap">
 
     <nav class="chips" aria-label="أقسام">
-      <a class="chip" href="index.html#games">الألعاب</a>
-      <a class="chip" href="index.html#how">إزاي تلعب</a>
-      <a class="chip" href="index.html#about">عن الألعاب</a>
-      <a class="chip on" href="design.html">صمّم لعبتك</a>
+      <a class="chip" href="index.html#games" data-en="Games">الألعاب</a>
+      <a class="chip" href="index.html#how" data-en="How to play">إزاي تلعب</a>
+      <a class="chip" href="index.html#about" data-en="About">عن الألعاب</a>
+      <a class="chip on" href="design.html" data-en="Make a game">صمّم لعبتك</a>
     </nav>
 
     <div class="page-head">
-      <h1>تصميم ألعاب موبايل</h1>
-      <p>بشتغل على ألعاب قصيرة بالعربي المصري، بتفتح من اللينك على الموبايل على طول. تحت: إزاي بفكر في اللعبة، وإيه اللي أقدر أعمله لو عايز لعبة.</p>
+      <h1 data-en="Mobile game design">تصميم ألعاب موبايل</h1>
+      <p data-en="I build short games in Egyptian Arabic that open straight from a link on your phone. Below: how I think about a game, and what I can build if you want one.">بشتغل على ألعاب قصيرة بالعربي المصري، بتفتح من اللينك على الموبايل على طول. تحت: إزاي بفكر في اللعبة، وإيه اللي أقدر أعمله لو عايز لعبة.</p>
     </div>
 
-    <section class="band">
+    <section class="band" data-ar-block>
       <h2>إزاي بفكر في اللعبة</h2>
       <div class="stack">
         <div class="card wide">
@@ -353,7 +426,7 @@ footer .copy{margin:8px 0 0;font-size:11.5px;color:#8a7350}
       </div>
     </section>
 
-    <section class="band">
+    <section class="band" data-ar-block>
       <h2>لو عايز حد يعملك لعبة</h2>
       <p class="lead">ده اللي أقدر أعمله، من غير كلام كبير.</p>
       <div class="stack">
@@ -418,18 +491,52 @@ footer .copy{margin:8px 0 0;font-size:11.5px;color:#8a7350}
         </div>
       </div>
     </section>
+    <section class="band" id="packages">
+      <h2 data-en="Packages">الباكدجات</h2>
+      <p class="lead" data-en="Three ways to work together. Pick one, or tell me what you have in mind.">تلات طرق للشغل مع بعض. اختار واحدة، أو قولي اللي في دماغك.</p>
+      <div class="pkgs">
+        <div class="pkg">
+          <h3 data-en="A full game on one page">لعبة كاملة في صفحة واحدة</h3>
+          <p data-en="Start to finish, opens from a link on any phone, no download and no account.">لعبة من أولها لآخرها، بتفتح من لينك على أي موبايل، من غير تحميل ومن غير حساب.</p>
+          <div class="pkg-meta">
+            <span class="pkg-line"><i data-en="Price">السعر</i><b data-pkg="full" data-field="price"></b></span>
+            <span class="pkg-line"><i data-en="Time">المدة</i><b data-pkg="full" data-field="days"></b></span>
+          </div>
+          <button class="pill pkg-btn" type="button" data-order="full"><span data-en="Order a game">اطلب لعبة</span></button>
+        </div>
+        <div class="pkg">
+          <h3 data-en="A story in Egyptian Arabic">حكاية بالعربي المصري</h3>
+          <p data-en="Written in everyday Egyptian Arabic, the way people talk, not formal Arabic.">مكتوبة بالعامية المصرية بأسلوب الناس، مش فصحى رسمية.</p>
+          <div class="pkg-meta">
+            <span class="pkg-line"><i data-en="Price">السعر</i><b data-pkg="story" data-field="price"></b></span>
+            <span class="pkg-line"><i data-en="Time">المدة</i><b data-pkg="story" data-field="days"></b></span>
+          </div>
+          <button class="pill pkg-btn" type="button" data-order="story"><span data-en="Order a game">اطلب لعبة</span></button>
+        </div>
+        <div class="pkg">
+          <h3 data-en="Art made for the game">رسم مخصوص للعبة</h3>
+          <p data-en="Scenes drawn for this game itself, not stock pictures.">مشاهد بتترسم للعبة نفسها، مش صور جاهزة.</p>
+          <div class="pkg-meta">
+            <span class="pkg-line"><i data-en="Price">السعر</i><b data-pkg="art" data-field="price"></b></span>
+            <span class="pkg-line"><i data-en="Time">المدة</i><b data-pkg="art" data-field="days"></b></span>
+          </div>
+          <button class="pill pkg-btn" type="button" data-order="art"><span data-en="Order a game">اطلب لعبة</span></button>
+        </div>
+      </div>
+      <p class="hint" data-en="Prices and timing are set per game, after we talk about what you want.">السعر والمدة بيتحددوا لكل لعبة لوحدها، بعد ما نتكلم في اللي انت عايزه.</p>
+    </section>
 
     <section class="band">
-      <h2>شوف شغلي</h2>
+      <h2 data-en="See my work">شوف شغلي</h2>
       <div class="grid">
         <a class="card" href="falah.html">
           <div class="thumb">
             <img src="falah.jpg" alt="فلاح الغيط: زقاق في القرية وقت الغروب" width="1600" height="900" loading="lazy">
           </div>
           <div class="body">
-            <h3>فلاح الغيط</h3>
-            <p>١٢ يوم في فدان الجد محمد: ازرع، بيع في السوق، وسلّم طلبات الناس.</p>
-            <span class="pill"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg> العب</span>
+            <h3 data-en="Falah El Geet">فلاح الغيط</h3>
+            <p data-en="12 days on grandfather Mohamed's plot: plant, sell at the market, and deliver what people ordered.">١٢ يوم في فدان الجد محمد: ازرع، بيع في السوق، وسلّم طلبات الناس.</p>
+            <span class="pill"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><span data-en="Try it">جرّبها</span></span>
           </div>
         </a>
         <a class="card" href="mekwagi.html">
@@ -437,33 +544,212 @@ footer .copy{margin:8px 0 0;font-size:11.5px;color:#8a7350}
             <img src="mekwagi.jpg" alt="حكاوي المكوجي: محل الكوي في الحارة" width="1200" height="900" loading="lazy">
           </div>
           <div class="body">
-            <h3>حكاوي المكوجي</h3>
-            <p>مكوجي في حارة، والإيجار بعد ٣ أيام. اكوي، عالج البقع، واسمع الحكايات.</p>
-            <span class="pill"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg> العب</span>
+            <h3 data-en="Mekwagi Stories">حكاوي المكوجي</h3>
+            <p data-en="An ironing shop in an alley, and the rent is due in 3 days. Iron, treat the stains, and hear the stories.">مكوجي في حارة، والإيجار بعد ٣ أيام. اكوي، عالج البقع، واسمع الحكايات.</p>
+            <span class="pill"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><span data-en="Try it">جرّبها</span></span>
           </div>
         </a>
       </div>
     </section>
 
-    <section class="band">
+    <section class="band" data-ar-block>
       <h2>أسئلة بتتكرر</h2>
       <div class="note"><b>بتشتغل على أي موبايل؟</b><p>أي موبايل فيه متصفح. والأحسن تلف الموبايل بالعرض عشان تشوف الشاشة كاملة.</p></div>
       <div class="note"><b>جوه فيسبوك أو انستجرام مش فاتحة؟</b><p>دوس على ⋯ فوق واختار «فتح في المتصفح»، وهتشتغل عادي.</p></div>
       <div class="note"><b>التقدم بيروح لو قفلت الصفحة؟</b><p>لأ. بيتحفظ في المتصفح على نفس الجهاز، وبترجع تكمل من مكانك.</p></div>
     </section>
 
+    <section class="band" id="order">
+      <h2 data-en="Request a game">اطلب لعبة</h2>
+      <p class="lead" data-en="Fill this in, then send it on WhatsApp. Nothing leaves your phone until you press the button.">املا ده، وبعدين ابعته على واتساب. مفيش حاجة بتطلع من عندك لحد ما تدوس الزرار.</p>
+      <form class="form" id="orderForm" novalidate>
+        <div>
+          <label for="fType" data-en="Game type">نوع اللعبة</label>
+          <select id="fType" name="type">
+            <option value="لعبة كاملة في صفحة واحدة" data-en="A full game on one page">لعبة كاملة في صفحة واحدة</option>
+            <option value="حكاية بالعربي المصري" data-en="A story in Egyptian Arabic">حكاية بالعربي المصري</option>
+            <option value="رسم مخصوص للعبة" data-en="Art made for the game">رسم مخصوص للعبة</option>
+            <option value="حاجة تانية" data-en="Something else">حاجة تانية</option>
+          </select>
+        </div>
+        <div>
+          <label for="fIdea" data-en="The idea in two lines">الفكرة في سطرين</label>
+          <textarea id="fIdea" name="idea" rows="4"></textarea>
+        </div>
+        <div class="row">
+          <div>
+            <label for="fBudget" data-en="Budget (optional)">الميزانية (اختياري)</label>
+            <input id="fBudget" name="budget" type="text" inputmode="numeric">
+          </div>
+          <div>
+            <label for="fContact" data-en="How to reach you">وسيلة التواصل</label>
+            <input id="fContact" name="contact" type="text">
+          </div>
+        </div>
+        <p class="hint" data-en="Your number or email, so I can reply. That is all.">رقمك أو إيميلك عشان أقدر أرد. خلاص كده.</p>
+        <div class="actions">
+          <button class="pill" type="submit" id="sendBtn"><span data-en="Send on WhatsApp">ابعت على واتساب</span></button>
+          <button class="btn-ghost" type="button" id="copyBtn" data-en="Copy the message">انسخ الرسالة</button>
+        </div>
+        <div class="preview" id="preview" aria-live="polite"></div>
+        <p class="hint" id="formNote" hidden data-en="WhatsApp did not open? Copy the message and send it yourself.">الواتساب مافتحش؟ انسخ الرسالة وابعتها بنفسك.</p>
+      </form>
+    </section>
+
     <footer>
       <div class="social">
-        <a class="soc" href="https://www.instagram.com/magedgamesy8x" target="_blank" rel="noopener">انستجرام</a>
-        <a class="soc" href="https://www.facebook.com/61598173894494/" target="_blank" rel="noopener">فيسبوك</a>
-        <a class="soc" href="https://youtube.com/@magedgames-y8x" target="_blank" rel="noopener">يوتيوب</a>
-        <a class="soc" href="https://www.tiktok.com/@magedgamesy8x" target="_blank" rel="noopener">تيك توك</a>
-        <a class="soc" href="articles.html">المقالات</a>
+        <a class="soc" href="https://www.instagram.com/magedgamesy8x" target="_blank" rel="noopener" data-en="Instagram">انستجرام</a>
+        <a class="soc" href="https://www.facebook.com/61598173894494/" target="_blank" rel="noopener" data-en="Facebook">فيسبوك</a>
+        <a class="soc" href="https://youtube.com/@magedgames-y8x" target="_blank" rel="noopener" data-en="YouTube">يوتيوب</a>
+        <a class="soc" href="https://www.tiktok.com/@magedgamesy8x" target="_blank" rel="noopener" data-en="TikTok">تيك توك</a>
+        <a class="soc" href="articles.html" data-en="Articles">المقالات</a>
       </div>
-      <b>ألعاب ماجد</b> · كل الألعاب تشتغل على الموبايل من غير تحميل
-      <div class="copy">© 2026 ألعاب ماجد — كل الحقوق محفوظة</div>
+      <b data-en="Maged Games">ألعاب ماجد</b> · كل الألعاب تشتغل على الموبايل من غير تحميل
+      <div class="copy" data-en="© 2026 Maged Games — all rights reserved">© 2026 ألعاب ماجد — كل الحقوق محفوظة</div>
     </footer>
   </div>
 </main>
+<script id="mg-lang-script">
+(function(){
+  var root=document.documentElement, LK='mg_lang', items=[];
+  var md=document.querySelector('meta[name="description"]');
+  var META={arT:document.title,arD:md?md.getAttribute('content'):'',
+            enT:root.getAttribute('data-title-en')||document.title,
+            enD:root.getAttribute('data-desc-en')||''};
+  function collect(){
+    items=[];
+    Array.prototype.forEach.call(document.querySelectorAll('[data-en]'),function(el){
+      items.push({el:el,kind:'html',ar:el.innerHTML,en:el.getAttribute('data-en')});
+    });
+    ['alt','aria-label','title'].forEach(function(k){
+      Array.prototype.forEach.call(document.querySelectorAll('[data-en-'+k+']'),function(el){
+        items.push({el:el,kind:k,ar:el.getAttribute(k)||'',en:el.getAttribute('data-en-'+k)});
+      });
+    });
+  }
+  function apply(lang){
+    var en=lang==='en';
+    root.lang=en?'en':'ar';
+    root.dir=en?'ltr':'rtl';
+    if(en){root.classList.add('lang-en');}else{root.classList.remove('lang-en');}
+    items.forEach(function(it){
+      if(it.en==null)return;
+      var v=en?it.en:it.ar;
+      if(it.kind==='html'){it.el.innerHTML=v;}else{it.el.setAttribute(it.kind,v);}
+    });
+    document.title=en?META.enT:META.arT;
+    var d=document.querySelector('meta[name="description"]');
+    if(d&&(en?META.enD:META.arD))d.setAttribute('content',en?META.enD:META.arD);
+    var btn=document.getElementById('langBtn');
+    if(btn){btn.textContent=en?'عربي':'EN';btn.setAttribute('aria-label',en?'التبديل للعربي':'Switch to English');}
+    try{localStorage.setItem(LK,en?'en':'ar');}catch(e){}
+  }
+  collect();
+  var q=null,m=/[?&]lang=(ar|en)/.exec(location.search);
+  if(m)q=m[1];
+  var saved='ar';
+  try{saved=q||localStorage.getItem(LK)||'ar';}catch(e){saved=q||'ar';}
+  apply(saved==='en'?'en':'ar');
+  var btn=document.getElementById('langBtn');
+  if(btn)btn.addEventListener('click',function(){apply(root.lang==='en'?'ar':'en');});
+  var burger=document.getElementById('burger'),nav=document.getElementById('mnav');
+  if(burger&&nav){
+    burger.addEventListener('click',function(e){
+      e.stopPropagation();
+      var o=nav.classList.toggle('open');
+      burger.setAttribute('aria-expanded',String(o));
+    });
+    document.addEventListener('click',function(e){
+      if(!nav.classList.contains('open'))return;
+      if(nav.contains(e.target)||burger.contains(e.target))return;
+      nav.classList.remove('open');burger.setAttribute('aria-expanded','false');
+    });
+  }
+})();
+
+</script>
+<script id="mg-offer-script">
+(function(){
+  /* ====== غيّر من هنا وبس ====== */
+  var MG_OFFER={
+    whatsapp:'201095016901',                       /* رقم الواتساب بصيغة دولية بدون + */
+    packages:{
+      full: {price:{ar:'حسب اللعبة',en:'Depends on the game'}, days:{ar:'—',en:'—'}},
+      story:{price:{ar:'حسب اللعبة',en:'Depends on the game'}, days:{ar:'—',en:'—'}},
+      art:  {price:{ar:'حسب اللعبة',en:'Depends on the game'}, days:{ar:'—',en:'—'}}
+    }
+  };
+  /* ========================= */
+  function lang(){return document.documentElement.lang==='en'?'en':'ar';}
+  function renderOffer(){
+    var L=lang();
+    Array.prototype.forEach.call(document.querySelectorAll('[data-pkg]'),function(el){
+      var k=el.getAttribute('data-pkg'),f=el.getAttribute('data-field');
+      var v=MG_OFFER.packages[k]&&MG_OFFER.packages[k][f];
+      if(v)el.textContent=v[L]||v.ar;
+    });
+  }
+  renderOffer();
+  try{new MutationObserver(renderOffer).observe(document.documentElement,{attributes:true,attributeFilter:['lang','dir']});}catch(e){}
+  var form=document.getElementById('orderForm');
+  if(!form)return;
+  var typeEl=document.getElementById('fType'),ideaEl=document.getElementById('fIdea'),
+      budEl=document.getElementById('fBudget'),conEl=document.getElementById('fContact'),
+      prev=document.getElementById('preview'),note=document.getElementById('formNote');
+  var last='';
+  function compose(){
+    var en=lang()==='en';
+    var L=[];
+    L.push(en?'Game request — Maged Games':'طلب لعبة — ألعاب ماجد');
+    L.push((en?'Type: ':'النوع: ')+(typeEl.value||'-'));
+    L.push((en?'Idea: ':'الفكرة: ')+(ideaEl.value.trim()||'-'));
+    L.push((en?'Budget: ':'الميزانية: ')+(budEl.value.trim()||(en?'not set':'مش محدد')));
+    L.push((en?'Contact: ':'التواصل: ')+(conEl.value.trim()||'-'));
+    return L.join('\n');
+  }
+  function show(text){last=text;prev.textContent=text;prev.classList.add('show');}
+  function copy(text){
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).catch(function(){fallback(text);});
+    }else{fallback(text);}
+  }
+  function fallback(text){
+    var t=document.createElement('textarea');t.value=text;t.style.position='fixed';t.style.top='-1000px';
+    document.body.appendChild(t);t.select();try{document.execCommand('copy');}catch(e){}document.body.removeChild(t);
+  }
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    if(!ideaEl.value.trim()||!conEl.value.trim()){
+      var en=lang()==='en';
+      if(!ideaEl.value.trim())ideaEl.focus();else conEl.focus();
+      show(en?'Please write the idea and how to reach you.':'اكتب الفكرة ووسيلة التواصل الأول.');
+      return;
+    }
+    var text=compose();
+    show(text);
+    if(note)note.hidden=true;
+    if(MG_OFFER.whatsapp){
+      var url='https://wa.me/'+MG_OFFER.whatsapp+'?text='+encodeURIComponent(text);
+      var w=window.open(url,'_blank');
+      if(!w&&note)note.hidden=false;
+    }else{
+      copy(text);
+      if(note)note.hidden=false;
+    }
+  });
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var text=last||compose();show(text);copy(text);
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('[data-order]'),function(b){
+    b.addEventListener('click',function(){
+      var k=b.getAttribute('data-order'),map={full:0,story:1,art:2};
+      if(typeEl)typeEl.selectedIndex=map[k]||0;
+      var sec=document.getElementById('order');
+      if(sec)sec.scrollIntoView({behavior:'smooth',block:'start'});
+      setTimeout(function(){if(ideaEl)ideaEl.focus({preventScroll:true});},350);
+    });
+  });
+})();
+</script>
 </body>
 </html>
