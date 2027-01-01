@@ -51,8 +51,8 @@ a{color:inherit;text-decoration:none}
 
 /* ===== hero ===== */
 .hero{padding:28px 0 4px}
-.hero h1{margin:0 0 8px;font-size:clamp(28px,6.4vw,52px);font-weight:800;line-height:1.2;color:#fff4de;letter-spacing:-.2px}
-.hero p{margin:0;color:var(--mut);font-size:clamp(14px,3.7vw,18px);max-width:44ch}
+.hero h1{margin:0 0 8px;font-size:clamp(30px,5.4vw,58px);font-weight:800;line-height:1.12;color:#fff4de;letter-spacing:-.3px}
+.hero p:not(.eyebrow){margin:0;color:#e0cba4;font-weight:600;font-size:clamp(15px,2.1vw,20px);line-height:1.6;max-width:40ch}
 
 /* ===== chips ===== */
 .chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 20px}
@@ -184,12 +184,13 @@ footer .soc:hover{background:rgba(217,185,106,.16);border-color:rgba(243,215,154
 @media(max-width:380px){footer .social{gap:4px}footer .soc{padding:5px 8px;font-size:11px}}
 footer .copy{margin:8px 0 0;font-size:11.5px;color:#8a7350}
 </style>
+<script>try{var q=/[?&]lang=(ar|en)/.exec(location.search);var l=q?q[1]:localStorage.getItem('mg_lang');if(l==='en'){document.documentElement.lang='en';document.documentElement.dir='ltr';}}catch(e){}</script>
 </head>
 <body>
 
-<div id="fbhint" style="display:none;position:fixed;top:0;left:0;right:0;z-index:9999;background:#1d130b;border-bottom:2px solid #d9b96a;color:#f3d79a;font-family:system-ui,sans-serif;font-size:15px;line-height:1.6;padding:12px 44px 12px 14px;text-align:right;direction:rtl">
-لو اللعبة مش شغالة، دوس على ⋯ فوق واختار «فتح في المتصفح».
-<button onclick="document.getElementById('fbhint').remove()" aria-label="قفل" style="position:absolute;top:6px;left:8px;background:none;border:0;color:#f3d79a;font-size:20px;line-height:1;padding:6px 8px;cursor:pointer">×</button>
+<div id="fbhint" style="display:none;position:fixed;top:0;inset-inline:0;z-index:9999;background:#1d130b;border-bottom:2px solid #d9b96a;color:#f3d79a;font-family:system-ui,sans-serif;font-size:15px;line-height:1.6;padding:12px 44px 12px 14px;text-align:start">
+<span data-en="If the game does not open, tap ⋯ at the top and choose &quot;Open in browser&quot;.">لو اللعبة مش شغالة، دوس على ⋯ فوق واختار «فتح في المتصفح».</span>
+<button onclick="document.getElementById('fbhint').remove()" aria-label="قفل" data-en-aria="Close" style="position:absolute;top:6px;inset-inline-end:8px;background:none;border:0;color:#f3d79a;font-size:20px;line-height:1;padding:6px 8px;cursor:pointer">×</button>
 </div>
 <script>
 (function(){try{var ua=navigator.userAgent||'';if(/FBAN|FBAV|FB_IAB|Instagram|Line\/|Messenger/i.test(ua)){var h=document.getElementById('fbhint');if(h){h.style.display='block';document.body.style.paddingTop='64px';}}}catch(e){}})();
@@ -197,9 +198,20 @@ footer .copy{margin:8px 0 0;font-size:11.5px;color:#8a7350}
 
 <header class="hdr">
   <div class="wrap">
-    <a class="brand" href="index.html"><span class="mark">م</span>ألعاب ماجد</a>
-    <a class="art" href="articles.html">مقالات</a>
-    <a class="go" href="falah.html">العب دلوقتي</a>
+    <a class="brand" href="index.html"><span class="mark" data-en="M">م</span><span data-en="Maged Games">ألعاب ماجد</span></a>
+    <a class="art" href="articles.html" data-en="Articles">مقالات</a>
+    <a class="go" href="falah.html" data-en="Play now">العب دلوقتي</a>
+    <button class="uibtn lang" id="langBtn" type="button" aria-label="Switch to English">EN</button>
+    <button class="uibtn burger" id="burger" type="button" aria-expanded="false" aria-controls="mnav" aria-label="القائمة" data-en-aria="Menu">☰</button>
+    <nav class="mnav" id="mnav">
+      <a class="play" href="falah.html" data-en="Play now">العب دلوقتي</a>
+      <a href="index.html" aria-current="page" data-en="Home">الرئيسية</a>
+      <a href="falah.html" data-en="Falah El Geet">فلاح الغيط</a>
+      <a href="mekwagi.html" data-en="Mekwagi Stories">حكاوي المكوجي</a>
+      <a href="newgame.html" data-en="El Wakala">الوكالة</a>
+      <a href="articles.html" data-en="Articles">مقالات</a>
+      <a href="design.html" data-en="Make a game">صمّم لعبتك</a>
+    </nav>
   </div>
 </header>
 
@@ -207,30 +219,31 @@ footer .copy{margin:8px 0 0;font-size:11.5px;color:#8a7350}
   <div class="wrap">
 
     <div class="hero">
-      <h1>حكايات من أرض الغيط</h1>
-      <p>ألعاب عربية قصيرة، تشتغل على الموبايل من غير تحميل ولا حساب.</p>
+      <p class="eyebrow" data-en="Short Arabic games · Free · No download">ألعاب عربية قصيرة · مجانًا · من غير تحميل</p>
+      <h1 data-en="Stories from the fields">حكايات من أرض الغيط</h1>
+      <p data-en="Short Arabic games that open in the browser on mobile and desktop, with no download and no account.">ألعاب عربية قصيرة، بتفتح في المتصفح على الموبايل والكمبيوتر، من غير تحميل ولا حساب.</p>
     </div>
 
     <nav class="chips" aria-label="أقسام">
-      <a class="chip on" href="#games">الألعاب</a>
-      <a class="chip" href="#how">إزاي تلعب</a>
-      <a class="chip" href="#about">عن الألعاب</a>
-      <a class="chip" href="design.html">صمّم لعبتك</a>
+      <a class="chip on" href="#games" data-en="Games">الألعاب</a>
+      <a class="chip" href="#how" data-en="How to play">إزاي تلعب</a>
+      <a class="chip" href="#about" data-en="About">عن الألعاب</a>
+      <a class="chip" href="design.html" data-en="Make a game">صمّم لعبتك</a>
     </nav>
 
     <section id="games">
       <div class="grid">
 
         <a class="feat" href="falah.html">
-          <img src="falah.jpg" alt="فلاح الغيط: زقاق في القرية وقت الغروب" width="1600" height="900" loading="eager" fetchpriority="high">
+          <img src="falah.jpg" alt="فلاح الغيط: زقاق في القرية وقت الغروب" data-en-alt="Falah El Geet: a village alley at sunset" width="1600" height="900" loading="eager" fetchpriority="high">
           <span class="scrim"></span>
-          <span class="badge">الموسم الأول</span>
+          <span class="badge" data-en="Season one">الموسم الأول</span>
           <div class="txt">
-            <h2>فلاح الغيط</h2>
-            <p class="sub">١٢ يوم في فدان الجد محمد: ازرع، فاصل في السوق، وسلّم طلبات الناس.</p>
+            <h2 data-en="Falah El Geet">فلاح الغيط</h2>
+            <p class="sub" data-en="Twelve days on grandfather Mohamed's plot: plant, sell at the market, and deliver what people ordered.">١٢ يوم في فدان الجد محمد: ازرع، فاصل في السوق، وسلّم طلبات الناس.</p>
             <span class="pill">
               <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
-              العب فلاح الغيط
+              <span data-en="Play Falah El Geet">العب فلاح الغيط</span>
             </span>
           </div>
         </a>
@@ -290,14 +303,14 @@ footer .copy{margin:8px 0 0;font-size:11.5px;color:#8a7350}
                 <rect x="240" y="172" width="9" height="10"/>
               </g>
             </svg>
-            <span class="soon-chip hot">مفاجأة</span>
+            <span class="soon-chip hot" data-en="Surprise">مفاجأة</span>
           </div>
           <div class="body">
-            <h3>الوكالة</h3>
-            <p>لعبة جديدة من نفس عالم الغيط.</p>
+            <h3 data-en="El Wakala">الوكالة</h3>
+            <p data-en="A new game from the same El Geet world.">لعبة جديدة من نفس عالم الغيط.</p>
             <span class="pill">
               <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
-              اعرف أكتر
+              <span data-en="Read more">اعرف أكتر</span>
             </span>
           </div>
         </a>
@@ -344,25 +357,25 @@ footer .copy{margin:8px 0 0;font-size:11.5px;color:#8a7350}
               <use href="#palm" transform="translate(58 202) scale(.92)"/>
               <use href="#palm" transform="translate(352 202) scale(.72) scale(-1 1)"/>
             </svg>
-            <span class="soon-chip">قريباً</span>
+            <span class="soon-chip" data-en="Coming soon">قريباً</span>
           </div>
           <div class="body">
-            <h3>الموسم التاني</h3>
-            <p>تكملة فلاح الغيط، لسه بنجهزها.</p>
+            <h3 data-en="Season two">الموسم التاني</h3>
+            <p data-en="The rest of Falah El Geet, still in the works.">تكملة فلاح الغيط، لسه بنجهزها.</p>
           </div>
         </div>
 
         <a class="card" href="mekwagi.html">
           <div class="thumb">
-            <img src="mekwagi.jpg" alt="حكاوي المكوجي: أب وابنه في محل مكوجي" width="1200" height="900" loading="lazy">
-            <span class="badge">جديد</span>
+            <img src="mekwagi.jpg" alt="حكاوي المكوجي: أب وابنه في محل مكوجي" data-en-alt="Mekwagi Stories: a father and his son in a laundry shop" width="1200" height="900" loading="lazy">
+            <span class="badge" data-en="New">جديد</span>
           </div>
           <div class="body">
-            <h3>حكاوي المكوجي</h3>
-            <p>مكوجي في حارة، والإيجار بعد ٣ أيام. اكوي، عالج البقع، واسمع حكاية كل قميص.</p>
+            <h3 data-en="Mekwagi Stories">حكاوي المكوجي</h3>
+            <p data-en="A laundry man in one alley, and the rent is due in 3 days. Iron, fight the stains, and hear the story of every shirt.">مكوجي في حارة، والإيجار بعد ٣ أيام. اكوي، عالج البقع، واسمع حكاية كل قميص.</p>
             <span class="pill">
               <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
-              العب
+              <span data-en="Play">العب</span>
             </span>
           </div>
         </a>
@@ -412,14 +425,14 @@ footer .copy{margin:8px 0 0;font-size:11.5px;color:#8a7350}
               <rect x="0" y="215" width="400" height="85" fill="#120b07"/>
               <rect x="0" y="215" width="400" height="2" fill="#5a3a1c" opacity=".7"/>
             </svg>
-            <span class="badge ghost">مقالات</span>
+            <span class="badge ghost" data-en="Articles">مقالات</span>
           </div>
           <div class="body">
-            <h3>مقالات من عالم الغيط</h3>
-            <p>حكايات قصيرة: أرض فلاح الغيط، والوكالة اللي جاية، وإزاي اللعبة بتتعمل.</p>
+            <h3 data-en="Stories from the El Geet world">مقالات من عالم الغيط</h3>
+            <p data-en="Short pieces: the land of Falah El Geet, the wakala that is coming, and how a game gets made.">حكايات قصيرة: أرض فلاح الغيط، والوكالة اللي جاية، وإزاي اللعبة بتتعمل.</p>
             <span class="pill">
               <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 5.5 20 12l-6.5 6.5-1.4-1.4 4.1-4.1H4v-2h12.2l-4.1-4.1z"/></svg>
-              اقرا المقالات
+              <span data-en="Read the articles">اقرا المقالات</span>
             </span>
           </div>
         </a>
@@ -428,50 +441,50 @@ footer .copy{margin:8px 0 0;font-size:11.5px;color:#8a7350}
     </section>
 
     <section class="band surprise" id="surprise">
-      <h2>قائمة المفاجأة</h2>
-      <p class="lead">حاجات لسه في الطريق، مش متاحة دلوقتي.</p>
+      <h2 data-en="Coming up">قائمة المفاجأة</h2>
+      <p class="lead" data-en="Things on the way, not available yet.">حاجات لسه في الطريق، مش متاحة دلوقتي.</p>
       <ul class="slist">
         <li class="srow">
-          <div class="stxt"><b>الموسم التاني، فلاح الغيط</b><small>تكملة الحكاية، لسه بنجهزها</small></div>
-          <span class="stag">قريباً</span>
+          <div class="stxt"><b data-en="Season two, Falah El Geet">الموسم التاني، فلاح الغيط</b><small data-en="The rest of the story, still in the works">تكملة الحكاية، لسه بنجهزها</small></div>
+          <span class="stag" data-en="Coming soon">قريباً</span>
         </li>
         <li class="srow">
-          <div class="stxt"><b>تحديث حكاوي المكوجي</b><small>أيام كوي جديدة وحاجات مش موجودة</small></div>
-          <span class="stag">في الشغل</span>
+          <div class="stxt"><b data-en="Mekwagi Stories update">تحديث حكاوي المكوجي</b><small data-en="New ironing days and things you have not seen">أيام كوي جديدة وحاجات مش موجودة</small></div>
+          <span class="stag" data-en="In the works">في الشغل</span>
         </li>
       </ul>
     </section>
 
     <section class="band" id="how">
-      <h2>إزاي تلعب</h2>
+      <h2 data-en="How to play">إزاي تلعب</h2>
       <div class="how">
-        <div class="how-item"><span class="ic">١</span><div><b>مجانًا كلها</b><small>من غير حساب ومن غير تحميل. دوس العب وخلاص.</small></div></div>
-        <div class="how-item"><span class="ic">٢</span><div><b>على الموبايل والكمبيوتر</b><small>اللعبة بتفتح في المتصفح على طول. الأحسن تلفّ الموبايل بالعرض.</small></div></div>
-        <div class="how-item"><span class="ic">٣</span><div><b>مش فاتحة جوه فيسبوك؟</b><small>دوس على ⋯ فوق واختار «فتح في المتصفح»، وهتشتغل عادي.</small></div></div>
+        <div class="how-item"><span class="ic">١</span><div><b data-en="Free, all of it">مجانًا كلها</b><small data-en="No account and no download. Tap play and go.">من غير حساب ومن غير تحميل. دوس العب وخلاص.</small></div></div>
+        <div class="how-item"><span class="ic">٢</span><div><b data-en="Phone or computer">على الموبايل والكمبيوتر</b><small data-en="The game opens in the browser straight away. Best with the phone turned sideways.">اللعبة بتفتح في المتصفح على طول. الأحسن تلفّ الموبايل بالعرض.</small></div></div>
+        <div class="how-item"><span class="ic">٣</span><div><b data-en="Not opening inside Facebook?">مش فاتحة جوه فيسبوك؟</b><small data-en="Tap ⋯ at the top and choose Open in browser, and it will work.">دوس على ⋯ فوق واختار «فتح في المتصفح»، وهتشتغل عادي.</small></div></div>
       </div>
     </section>
 
     <section class="band about" id="about">
-      <h2>عن الألعاب</h2>
-      <p>لعبتين قصيرتين من عالم واحد: أرض جدّ في الغيط، وحارة فيها محل مكوجي. كل لعبة بتخلص في جلسة واحدة، وبتحفظ اللي وصلت له على جهازك.</p>
+      <h2 data-en="About the games">عن الألعاب</h2>
+      <p data-en="Two short games from one world: a grandfather's land in the fields, and an alley with a laundry shop. Each game finishes in one sitting and keeps your progress on your device.">لعبتين قصيرتين من عالم واحد: أرض جدّ في الغيط، وحارة فيها محل مكوجي. كل لعبة بتخلص في جلسة واحدة، وبتحفظ اللي وصلت له على جهازك.</p>
     </section>
 
     <section class="band">
-      <h2>عايز لعبة؟</h2>
-      <p class="lead">بشتغل على ألعاب موبايل بالعربي المصري، بتفتح من اللينك على طول.</p>
-      <a class="pill" href="design.html">تصميم الألعاب <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 5.5 20 12l-6.5 6.5-1.4-1.4 4.1-4.1H4v-2h12.2l-4.1-4.1z"/></svg></a>
+      <h2 data-en="Want a game?">عايز لعبة؟</h2>
+      <p class="lead" data-en="I build mobile games in Egyptian Arabic that open straight from a link.">بشتغل على ألعاب موبايل بالعربي المصري، بتفتح من اللينك على طول.</p>
+      <a class="pill" href="design.html"><span data-en="Game design">تصميم الألعاب</span> <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 5.5 20 12l-6.5 6.5-1.4-1.4 4.1-4.1H4v-2h12.2l-4.1-4.1z"/></svg></a>
     </section>
 
     <footer>
       <div class="social">
-        <a class="soc" href="https://www.instagram.com/magedgamesy8x" target="_blank" rel="noopener">انستجرام</a>
-        <a class="soc" href="https://www.facebook.com/61598173894494/" target="_blank" rel="noopener">فيسبوك</a>
-        <a class="soc" href="https://youtube.com/@magedgames-y8x" target="_blank" rel="noopener">يوتيوب</a>
-        <a class="soc" href="https://www.tiktok.com/@magedgamesy8x" target="_blank" rel="noopener">تيك توك</a>
-        <a class="soc" href="articles.html">مقالات</a>
+        <a class="soc" href="https://www.instagram.com/magedgamesy8x" target="_blank" rel="noopener" data-en="Instagram">انستجرام</a>
+        <a class="soc" href="https://www.facebook.com/61598173894494/" target="_blank" rel="noopener" data-en="Facebook">فيسبوك</a>
+        <a class="soc" href="https://youtube.com/@magedgames-y8x" target="_blank" rel="noopener" data-en="YouTube">يوتيوب</a>
+        <a class="soc" href="https://www.tiktok.com/@magedgamesy8x" target="_blank" rel="noopener" data-en="TikTok">تيك توك</a>
+        <a class="soc" href="articles.html" data-en="Articles">مقالات</a>
       </div>
-      <b>ألعاب ماجد</b> · كل الألعاب تشتغل على الموبايل من غير تحميل
-      <div class="copy">© 2026 ألعاب ماجد — كل الحقوق محفوظة</div>
+      <b data-en="Maged Games">ألعاب ماجد</b> <span data-en="· every game runs on your phone, no download">· كل الألعاب تشتغل على الموبايل من غير تحميل</span>
+      <div class="copy" data-en="© 2026 Maged Games — all rights reserved">© 2026 ألعاب ماجد — كل الحقوق محفوظة</div>
     </footer>
 
   </div>
@@ -514,5 +527,88 @@ footer .copy{margin:8px 0 0;font-size:11.5px;color:#8a7350}
 }
 @media(max-width:359px){.hdr .art{display:none}}
 </style>
+<style id="uifix">
+/* العناصر التلاتة الجديدة: زرار القائمة، زرار EN، شريط الهيرو */
+.hero .eyebrow{display:inline-flex;align-items:center;gap:8px;margin:0 0 12px;max-width:none;
+  background:rgba(217,185,106,.10);border:1px solid rgba(217,185,106,.45);color:var(--acc2);
+  font-weight:700;font-size:12.5px;line-height:1.5;padding:5px 14px;border-radius:999px}
+.hdr .wrap{flex-wrap:wrap}
+.uibtn{display:inline-grid;place-items:center;flex:none;cursor:pointer;padding:0;
+  background:var(--card);border:1px solid var(--line);color:#fff4de;border-radius:12px;
+  width:36px;height:36px;font-size:16px;line-height:1}
+.uibtn:hover{border-color:var(--acc);color:#fff}
+.hdr .lang{width:auto;padding:0 11px;font-size:12.5px;font-weight:800;color:var(--acc2);border-color:rgba(217,185,106,.45)}
+.hdr .lang:hover{background:rgba(217,185,106,.14);color:var(--acc2)}
+.mnav{display:none;flex:1 0 100%;flex-direction:column;gap:2px;padding:6px 0 10px;border-top:1px solid var(--line)}
+.mnav.open{display:flex}
+.mnav a{display:block;padding:9px 12px;border-radius:12px;font-weight:700;font-size:14.5px;color:var(--ink)}
+.mnav a:hover{background:var(--card)}
+.mnav a[aria-current="page"]{background:var(--card);color:var(--acc2)}
+@media(max-width:520px){.hdr .art{display:none}}
+.hdr .wrap{gap:10px}
+.hdr .brand{min-width:0}
+.hdr .brand>span:last-child{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mnav .play{display:none}
+@media(max-width:520px){
+  .hdr .wrap{gap:8px;min-height:54px}
+  .hdr .brand{font-size:16.5px;gap:7px}
+  .hdr .brand .mark{width:26px;height:26px;border-radius:8px;font-size:14px}
+  .hdr .go{display:none}
+  .hdr .lang{width:auto;height:32px;font-size:11.5px;padding:0 9px;margin-inline-start:auto}
+  .uibtn{width:32px;height:32px;border-radius:10px;font-size:15px}
+  .mnav .play{display:block;margin:0 0 4px;text-align:center;background:var(--acc);color:#2a1a08;font-weight:800}
+  .mnav .play:hover{background:var(--acc2)}
+}
+</style>
+<script>
+(function(){
+  var META={
+    ar:{title:'ألعاب ماجد: فلاح الغيط وحكاوي المكوجي',desc:'ألعاب عربية قصيرة تشتغل على الموبايل: فلاح الغيط، وحكاوي المكوجي.'},
+    en:{title:'Maged Games: Falah El Geet and Mekwagi Stories',desc:'Short Arabic games that run on your phone: Falah El Geet and Mekwagi Stories.'}
+  };
+  var LK='mg_lang',items=[];
+  function collect(){
+    items=[];
+    Array.prototype.forEach.call(document.querySelectorAll('[data-en]'),function(el){
+      items.push({el:el,kind:'html',ar:el.innerHTML,en:el.getAttribute('data-en')});
+    });
+    ['alt','aria-label','title'].forEach(function(k){
+      Array.prototype.forEach.call(document.querySelectorAll('[data-en-'+k+']'),function(el){
+        items.push({el:el,kind:k,ar:el.getAttribute(k)||'',en:el.getAttribute('data-en-'+k)});
+      });
+    });
+  }
+  function apply(lang){
+    var en=lang==='en',root=document.documentElement;
+    root.lang=en?'en':'ar'; root.dir=en?'ltr':'rtl';
+    items.forEach(function(it){
+      if(it.en==null)return;
+      var v=en?it.en:it.ar;
+      if(it.kind==='html'){it.el.innerHTML=v;}else{it.el.setAttribute(it.kind,v);}
+    });
+    document.title=en?META.en.title:META.ar.title;
+    var md=document.querySelector('meta[name="description"]');
+    if(md)md.setAttribute('content',en?META.en.desc:META.ar.desc);
+    var btn=document.getElementById('langBtn');
+    if(btn){btn.textContent=en?'عربي':'EN';btn.setAttribute('aria-label',en?'التبديل للعربي':'Switch to English');}
+    try{localStorage.setItem(LK,en?'en':'ar');}catch(e){}
+  }
+  collect();
+  var q=null,m=/[?&]lang=(ar|en)/.exec(location.search);
+  if(m)q=m[1];
+  var saved='ar';
+  try{saved=q||localStorage.getItem(LK)||'ar';}catch(e){saved=q||'ar';}
+  apply(saved==='en'?'en':'ar');
+  var btn=document.getElementById('langBtn');
+  if(btn)btn.addEventListener('click',function(){apply(document.documentElement.lang==='en'?'ar':'en');});
+  var burger=document.getElementById('burger'),nav=document.getElementById('mnav');
+  if(burger&&nav){
+    burger.addEventListener('click',function(){
+      var o=nav.classList.toggle('open');
+      burger.setAttribute('aria-expanded',String(o));
+    });
+  }
+})();
+</script>
 </body>
 </html>
